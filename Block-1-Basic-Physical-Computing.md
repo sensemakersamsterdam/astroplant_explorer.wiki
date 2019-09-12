@@ -16,3 +16,15 @@ First we play around to make one LED light up:
 
 For more background look at:
 [https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins)
+
+## Button: switch temporary make
+* pull-up and pull-down resistors
+* debouncing
+
+Here we connect a button to use it as input.
+Connect button to D05
+Write a python script to use a button as input.
+Then adapt this python script to switch the LED we connected earlier on and off.
+
+For more background look at:
+[https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ ](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ )
