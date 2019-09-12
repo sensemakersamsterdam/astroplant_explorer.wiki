@@ -7,8 +7,8 @@ We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Ast
 * Button 3 (SW3) on D07
 
 ## LED: a Light Emitting Diode
-* works only one way (anode / cathode), long leg is +, short leg is – (with flat side of bulb)
-* needs additional resistor to restrict current (on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
+* LED work only one way (anode / cathode), long leg is +, short leg is – (with flat side of bulb)
+* LED need an additional resistor to restrict current (on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
 
 First we play around to make one LED light up: 
 * Connect LED to D20
@@ -28,3 +28,15 @@ Then adapt this python script to switch the LED we connected earlier on and off.
 
 For more background look at:
 [https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ ](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ )
+
+## PWM: pulse width modulation
+* way to realize a voltage between 0 and 3.3 Volt
+* difference between hardware and software PWM
+
+Write a python script to change the intensity of a LED between 20 and 100 percent (and back).
+
+For more background look at:
+[For more background look at: https://www.mbtechworks.com/projects/raspberry-pi-pwm.html ](For more background look at: https://www.mbtechworks.com/projects/raspberry-pi-pwm.html )
+
+## Challenge 1
+Build a circuit with 1 LED and 3 buttons: one button is on/off, second used to increase light, third to decrease light.
