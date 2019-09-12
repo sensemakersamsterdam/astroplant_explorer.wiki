@@ -1,0 +1,15 @@
+We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Astroplant:
+* LED Red on D20
+* LED Blue on D21
+* LED Far Red (or whatever color you have) on D18
+* Button 1 (SW1) on D05
+* Button 2 (SW2) on D06
+* Button 3 (SW3) on D07
+
+## LED: a Light Emitting Diode
+* works only one way (anode / cathode), long leg is +, short leg is – (with flat side of bulb)
+* needs additional resistor to restrict current (on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
+
+First we play around to make one LED light up: 
+* Connect LED to D20
+* Write a python script LED.py to blink the LED.
