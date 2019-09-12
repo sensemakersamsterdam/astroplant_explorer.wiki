@@ -36,7 +36,7 @@ For more background look at:
 Write a python script to change the intensity of a LED between 20 and 100 percent (and back).
 
 For more background look at:
-[For more background look at: https://www.mbtechworks.com/projects/raspberry-pi-pwm.html ](For more background look at: https://www.mbtechworks.com/projects/raspberry-pi-pwm.html )
+[https://www.mbtechworks.com/projects/raspberry-pi-pwm.html ](https://www.mbtechworks.com/projects/raspberry-pi-pwm.html )
 
 ## Challenge 1
 Build a circuit with 1 LED and 3 buttons: one button is on/off, second used to increase light, third to decrease light.
