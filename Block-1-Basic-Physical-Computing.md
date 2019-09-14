@@ -12,7 +12,7 @@ We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Ast
 
 First we play around to make one LED light up: 
 * Connect LED to D20
-* Write a python script LED.py to blink the LED.
+* Write a python script LED.py to blink the LED or look [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/LED.py).
 
 For more background look at:
 [https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins)
