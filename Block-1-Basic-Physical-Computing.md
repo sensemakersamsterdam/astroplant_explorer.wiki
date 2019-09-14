@@ -33,7 +33,7 @@ For more background look at:
 * way to realize a voltage between 0 and 3.3 Volt
 * difference between hardware and software PWM
 
-Write a python script to change the intensity of a LED between 20 and 100 percent (and back).
+Write a python script to change the intensity of a LED between 20 and 100 percent (and back) (or copy the code [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/pwmLED.py)).
 
 For more background look at:
 [https://www.mbtechworks.com/projects/raspberry-pi-pwm.html ](https://www.mbtechworks.com/projects/raspberry-pi-pwm.html )
