@@ -23,7 +23,7 @@ For more background look at:
 
 Here we connect a button to use it as input.
 Connect button to D05
-Write a python script to use a button as input.
+Write a python script to use a button as input or us [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/switch.py) code.
 Then adapt this python script to switch the LED we connected earlier on and off.
 
 For more background look at:
