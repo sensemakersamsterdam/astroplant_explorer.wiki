@@ -24,7 +24,7 @@ For more background look at:
 Here we connect a button to use it as input.
 Connect button to D05
 Write a python script to use a button as input or us [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/switch.py) code.
-Then adapt this python script to switch the LED we connected earlier on and off.
+Then adapt this python script to switch the LED we connected earlier on and off to make it into something like [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/switchLED.py).
 
 For more background look at:
 [https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ ](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ )
