@@ -1,0 +1,13 @@
+To get data together from several Astroplant throughout the world and to analyse these, we use a central Cloud platform at SURF. Here all data is stored and ready to visualise or analyse.
+
+## Sending the data
+...
+
+## Visualising the data
+...
+
+## Analysing the data
+...
+
+## Publishing data
+...
