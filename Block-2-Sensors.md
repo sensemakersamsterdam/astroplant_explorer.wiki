@@ -25,7 +25,7 @@ Use the test script "waterTemp.py" from the directory "sensor-test-scripts"
 
 In the Maxim library you can specify things like resolution...
 
-More inför on the DS18B20 sensor can be found here...
+More info how to use the DS18B20 sensor with a Raspberry Pi can be found on [http://domoticx.com/raspberry-pi-temperatuur-sensor-ds18b20-uitlezen/](http://domoticx.com/raspberry-pi-temperatuur-sensor-ds18b20-uitlezen/) (in Dutch)
 
 ## BH1750
 The BH1750 sensor should be connected to I2C (I2C0, I2C1 or I2C2 does not matter).
