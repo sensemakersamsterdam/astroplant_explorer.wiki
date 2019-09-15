@@ -7,8 +7,11 @@ We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Ast
 * Button 3 (SW3) on D07
 
 ## LED: a Light Emitting Diode
-* LED work only one way (anode / cathode), long leg is +, short leg is – (with flat side of bulb)
-* LED need an additional resistor to restrict current (on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
+LEDs have become quite popular light sources, since they are much more power efficient than classic light bulbs. There are a few things practical to know when using LEDs in circuits:
+* LEDs work only one way: there is a "+" (anode) and a "-" side (cathode), long leg is +, short leg is – (with flat spot)
+(source By Inductiveload - Own work by uploader, drawn in Solid Edge and Inkscape., Public Domain, https://commons.wikimedia.org/w/index.php?curid=6431789)
+* LEDs have a low resistance and behave different from light bulbs. When more voltage is applied, the voltage drop remains constant: manufacturers specify this voltage drop as 'Forwarding Voltage'. To restrict the current through the LED we need an additional resistor. Otherwise a high current may damage the LED or even your Pi. Apart from a forwarding voltage manufacturers specify the power (mW) of forwarding current (mA) of LEDs. If a LED has a forwarding current of 15mA and a forwarding voltage of 1.7V you can calculate the value of the resistor: since the Pi sullies 3.3 Volt and 1.7 Volt will drop over the LED, we need a resistor of (3.3 - 1.7)Volt/ 15 mA = 106 Ohm.
+(common used values of resistors for simple LEDs on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
 
 First we play around to make one LED light up: 
 * Connect LED to D20
