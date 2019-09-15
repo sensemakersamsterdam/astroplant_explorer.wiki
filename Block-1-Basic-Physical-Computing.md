@@ -15,7 +15,7 @@ LEDs have become quite popular light sources, since they are much more power eff
 (image form WikiPedia by Inductiveload - Own work by uploader, drawn in Solid Edge and Inkscape., Public Domain, https://commons.wikimedia.org/w/index.php?curid=6431789)
 * LEDs have a low resistance and behave different from light bulbs. When more voltage is applied, the voltage drop remains constant: manufacturers specify this voltage drop as 'Forwarding Voltage'. To restrict the current through the LED, we often use an additional resistor. Otherwise a high current may damage the LED or even your Pi. Apart from a forwarding voltage manufacturers specify the power (mW) and/or forwarding current (mA) of LEDs. If a LED has a forwarding current of 15mA and a forwarding voltage of 1.7V you can calculate the value of the resistor you need: since the Pi sullies 3.3 Volt and 1.7 Volt will drop over the LED, we need a resistor of (3.3 - 1.7)Volt/ 15 mA = 106 Ohm.
 (common used values of resistors for simple LEDs on 3.3 Volt: Red 91 Ohm, Green, Yellow or Orange 60 Ohm, Blue none)
-Grove LED opponents have a resistor that you can adjust by turning a screw: if you put in a LED, just switch it on an turn the intensity to a nice bright value.
+Grove LED-components have a resistor that you can adjust by turning a screw: if you put in a LED, just switch it on an turn the intensity to a nice bright value.
 
 First we play around to make one LED light up: 
 * Connect LED to D20 (colour does not really matter but in the Astroplant D20 is for the red LEDs).
