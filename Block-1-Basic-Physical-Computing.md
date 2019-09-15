@@ -9,6 +9,7 @@ We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Ast
 ## LED: a Light Emitting Diode
 LEDs have become quite popular light sources, since they are much more power efficient than classic light bulbs. There are a few things practical to know when using LEDs in circuits:
 * LEDs work only one way: there is a "+" (anode) and a "-" side (cathode), long leg is +, short leg is – (with flat spot)
+
 ![image LED from Wikipedia](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/LED%2C_5mm%2C_green_(en).svg)
 
 (image form WikiPedia by Inductiveload - Own work by uploader, drawn in Solid Edge and Inkscape., Public Domain, https://commons.wikimedia.org/w/index.php?curid=6431789)
