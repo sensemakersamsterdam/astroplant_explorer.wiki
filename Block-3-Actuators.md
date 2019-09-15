@@ -1,0 +1,22 @@
+Apart from sensors that measure things, the Astroplant needs 'actuators' to control things like fans and power LEDs. Actuators are 'outputs', components that set things in motion. Many actuators like motors have a high power demand and can not be directly connected to the pins of a Raspberry Pi. For this we need 'relais' or 'drivers'.
+
+## Relais
+Used in the standard Astroplant to switch fans on or off. Since fans use motors that run (mostly) with higher voltages and with higher (and often irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
+* Mechanical relais
+* MOS-FET
+* Opto coupler
+
+## Motor driver
+Not used in the standard Astroplant, but if you want to control the speed of fans (fast if it is hot and slow if it is cold) you need some kind of control. We often find these also in robots to control speed and steering.
+Motor drivers can be bought complete, or you can build your own.
+More info...
+
+## LED driver
+The Grow LEDs in the Astroplant are similar to motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
+More info...
+
+## LCD display
+To show status and measurements, the Astroplant has a display. 
+The Explorer has a similar display which can be connected to the I2C bus.
+If you installed the software for the sensors the script for the LCD display is already there.
+You can test the LCD display with the script ... in the directory ...
