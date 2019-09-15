@@ -11,7 +11,7 @@ Software installation is described at [the Astroplant Gitbook pages](https://ast
 The DHT22 sensor should be connected to D17.
 It uses the One Wire protocol which has to be enabled in the Rasp-config. More info...
 Use the test script "AdafruitDHT.py 2302 17" from the directory "Adafruit_Python_DHT/examples "
-Be sure to specify pin 17 in scripts you test with...
+Be sure to specify pin 17 in scripts you test with.
 
 ## DS18B20
 The DS18B20 sensor should be connected to D4.
