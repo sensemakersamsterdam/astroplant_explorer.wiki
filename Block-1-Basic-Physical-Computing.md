@@ -23,9 +23,11 @@ First we play around to make one LED light up:
 For more background look at:
 [https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins)
 
-## Button: switch temporary make
-* pull-up and pull-down resistors
-* debouncing
+## Buttons (switches).
+We will use buttons in the Astroplant to trigger processes like shut-down or reboot (the Astroplant will run headless, and Raspberry Pis don't like to be switched of by just pulling the plug.)
+The buttons are 'push buttons' that temporarily make a contact. With buttons a few things are practical to know: 
+* when you make or brake a contact the electric charge on a pin will not automatically disappear. A computer expecting 0V or 3.3V may get something in between. This may cause all kinds of strange behaviour. The solution is to use a resistor to leak the remaining charge away. When a pin is normally 3.3V (high) and we connect it to 0 (low), we want to 'pull it up' when we release it. When it is 0 and we temporarily make it 3.3V we pull it down as soon as it is released to 0. We can use physical resistors for this, but many devices (Raspberry Pi, Arduino) have internal resistors that you can use from software. (These pull-up or pull-down resistors have always very high values like 1 MegaOhm, since you do not want to leak much current all the time, and the amounts of charge are actually very small)
+* debouncing: when a switch closes it might (mechanically) vibrate and actually switches a couple of times. Computer who read a value might get confused, and it is important to get a stable reading. It can be solved physically with a capacitor (filtering away the spikes), or in software (by reading a couple of times and starting action once the status of the switch is stable).
 
 Here we connect a button to use it as input.
 Connect button to D05
