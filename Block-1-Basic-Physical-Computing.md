@@ -36,11 +36,12 @@ Write a python script to use a button as input or us [this](https://github.com/s
 Then adapt this python script to switch the LED we connected earlier on and off to make it into something like [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/switchLED.py).
 
 For more background look at:
-[https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ ](https://www.cl.cam.ac.uk/projects/raspberrypi/tutorials/robot/buttons_and_switches/ )
+[https://raspberrypihq.com/use-a-push-button-with-raspberry-pi-gpio/](https://raspberrypihq.com/use-a-push-button-with-raspberry-pi-gpio/)
 
 ## PWM: pulse width modulation
-* way to realize a voltage between 0 and 3.3 Volt
-* difference between hardware and software PWM
+The pins on a Raspberry Pi are all digital: they are either High (3.3V) or Low (0V.). So if we need to dim a LED we can not just adjust the voltage. One trick to get the same result is to switch a pin very quickly: If the voltage is 3.3V for half the time and 0V for the other time, the average Voltage is 3.3 / 2 = 1.65 Volt. If you do it slow you will notice the flickering, but quick (100 times per second (100Hz)) you will not. A few practical things:
+* In the standard software libraries for the Pi, there are already ways provided to do pwm. You have to specify the switching frequency and the 'duty cycle' (the percentage the thing is 'on')
+* When you read about PWM you may notice there is a difference between software and hardware PWM: With software PWM the main processor is involved with the switching (so since it also has to do other things this might go not as smooth), with hardware PWM there are dedicated circuits that control the switching.
 
 Write a python script to change the intensity of a LED between 20 and 100 percent (and back) (or copy the code [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%201/pwmLED.py)).
 
