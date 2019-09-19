@@ -1,6 +1,6 @@
 ![image of explorer board with sensors](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/explorer.jpeg)
 
-The Astroplant Explorer Kit is an educational tool to help students understand the Astroplant project and design their own experiments. Instead of working on one (relative expensive) installation for the whole class, students can have their own set-up to try things out. The kit can be used in different ways: From building everything step by step, to a quick way to have a working basis for enhancement. 
+The Astroplant Explorer Kit is an educational tool to help students understand the Astroplant project and design their own experiments. Instead of working on one (relatively expensive) installation for the whole class, students can have their own set-up to try things out. The kit can be used in different ways: From building everything step by step, to a quick way to have a working basis for enhancement. 
 
 # Requirements
 The Explorer Kit should be fully compatible with the set-up of the official kit: meaning the software of the Astroplant repository should work on the explorer kit without changes. 
