@@ -28,7 +28,8 @@ The sensor uses 3 wires: power, ground and a digital input. The DHT22 sensor sho
 Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that:  
 https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ )
 
-For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant GitBook as mentioned above. 
+For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant GitBook as mentioned above.
+ 
 $ git clone https://github.com/adafruit/Adafruit_Python_DHT
 $ sudo pip3 install Adafruit_DHT
 
