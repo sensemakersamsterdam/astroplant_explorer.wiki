@@ -1,10 +1,14 @@
-We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Astroplant:
+We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Astroplant.
+
+We use the Grove System for our connectors:
 * LED Red on D20
 * LED Blue on D21
 * LED Far Red (or whatever color you have) on D18
 * Button 1 (SW1) on D05
 * Button 2 (SW2) on D06
 * Button 3 (SW3) on D07
+
+Before using Grove, make sure the grove.py library is installed. See [here](http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/#software). 
 
 ## LED: a Light Emitting Diode
 LEDs have become quite popular light sources, since they are much more power efficient than classic light bulbs. There are a few things practical to know when using LEDs in circuits:
