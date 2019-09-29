@@ -22,7 +22,7 @@ Digital sensors need to communicate with the computer in a different way. Digita
 The i2c protocol is very popular and uses 4 wires: VCC and Ground (the 3.3 and 0 Volt power supply), a ‘data’ wire and a ‘clock’ wire. If we think about serial communication as a kind of ‘Morse’, we know of Morse that it is hard to find out at what speed someone is sending and where message parts start. The clock line provides a ‘beat’ for that, so the receiver does not have to guess. In practice communication protocols are a bit more compact and with that more cryptic than sending out nicely readable commands in plain English, but you will get the concept.
 
 ## DHT22
-The AstroPlant is using a DHT22 sensor to measure air temperature and humidity. The (white) DHT22 is a more ‘pro’ version that it’s little (blue) brother the DHT11. 
+The AstroPlant is using a DHT22 sensor to measure air temperature and humidity. The (white) DHT22 is a more ‘pro’ version that its little (blue) brother the DHT11. 
 
 The sensor uses 3 wires: power, ground and a digital input. The DHT22 sensor should be connected to D17. 
 Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that:  
