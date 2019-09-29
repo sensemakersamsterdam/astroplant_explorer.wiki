@@ -51,6 +51,7 @@ More info how to use the DS18B20 sensor with a Raspberry Pi can be found on [htt
 
 ## BH1750
 The BH1750 sensor should be connected to I2C (I2C0, I2C1 or I2C2 does not matter).
+Since the BH1750 does not come with a Grove connector we use '4 pin Female Jumper to Grove 4 pin Conversion Cables' Use the standard Grove colour coding: Black=Ground, Red=VCC, White=SDA and Yellow=SCL . 
 
 Since I2C is a 'bus' many sensors can share the same two wires: SDA (data) and SCL (clock).
 
