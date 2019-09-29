@@ -22,13 +22,19 @@ Digital sensors need to communicate with the computer in a different way. Digita
 The i2c protocol is very popular and uses 4 wires: VCC and Ground (the 3.3 and 0 Volt power supply), a ‘data’ wire and a ‘clock’ wire. If we think about serial communication as a kind of ‘Morse’, we know of Morse that it is hard to find out at what speed someone is sending and where message parts start. The clock line provides a ‘beat’ for that, so the receiver does not have to guess. In practice communication protocols are a bit more compact and with that more cryptic than sending out nicely readable commands in plain English, but you will get the concept.
 
 ## DHT22
-The DHT22 sensor should be connected to D17.
+The AstroPlant is using a DHT22 sensor to measure air temperature and humidity. The (white) DHT22 is a more ‘pro’ version that it’s little (blue) brother the DHT11. 
 
-It uses the One Wire protocol which has to be enabled in the Rasp-config. More info...
+The sensor uses 3 wires: power, ground and a digital input. The DHT22 sensor should be connected to D17. 
+Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that:  
+https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ )
 
-Use the test script "AdafruitDHT.py 2302 17" from the directory "Adafruit_Python_DHT/examples "
+For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant GitBook as mentioned above. 
+$ git clone https://github.com/adafruit/Adafruit_Python_DHT
+$ sudo pip3 install Adafruit_DHT
 
-Be sure to specify pin 17 in scripts you test with.
+Use the test script "simpletest.py" from the directory "Adafruit_Python_DHT/examples " Be sure to specify pin = 17 for Raspberry Pi in scripts you test with (instead of what there might be in by default).
+
+For more information you can also look at https://learn.adafruit.com/dht and https://github.com/adafruit/Adafruit_Python_DHT 
 
 ## DS18B20
 The DS18B20 sensor should be connected to D4.
@@ -52,7 +58,9 @@ You can see which addresses are in use by the command 'i2cdetect -y 1'
 
 Use the test script "bh1750.py" from the directory "sensor-test-scripts"
 
-More information on the I2C protocol can be found here...
+More information on the I2C protocol can be found at https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c 
+
+More info on the sensor: https://www.raspberrypi-spy.co.uk/2015/03/bh1750fvi-i2c-digital-light-intensity-sensor/ 
 
 ## MH-Z19B
 The MH-Z19B sensor is a bit different that it uses 5Volt (where all the other sensor work on the standard 3.3V of the Raspberry Pi). Fortunately there are a couple of 5V pins on the GPIO which you can use.
@@ -62,6 +70,4 @@ The UART protocol uses to wires one from TX (transmit) of the sensor to RX (read
 
 Use the test script "co2.py" from the directory "sensor-test-scripts"
 
-More information on the UART protocol can be found here...
-
-More info on the MH-Z19B sensor can be found here...
+More info on the MH-Z19B sensor can be found at https://github.com/UedaTakeyuki/mh-z19 
