@@ -8,7 +8,7 @@ Standard are:
 Software installation is described at [the Astroplant Gitbook pages](https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch) under **steps 5 to 7: Enabling sensors, Installing software packages and Test sensors**
 
 ## General 
-Before we start with connecting specific sensors, it might be good to give some general background, especially if you are new to electronics and sensors. [Otherwise you might skip this part] We will make this into a short video soon, so it will be less reading.
+Before we start with connecting specific sensors, it might be good to give some general background, especially if you are new to electronics and sensors. [Otherwise you might skip this General part] We will make this into a short video soon, so it will be less reading.
 
 Analogue and digital sensors: 
 It is handy to know the difference. An Arduino has both analogue and digital pins, a Raspberry Pi only digital. 
