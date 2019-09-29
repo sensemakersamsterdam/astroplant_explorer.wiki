@@ -45,6 +45,10 @@ The DS18B20 sensor should be connected to D4.
 
 Like the DHT22 sensor it is using the One Wire protocol. (same stuff applies...)
 
+The software is supplied as part of the Astroplant sensor scripts:  
+
+`$ git clone https://github.com/AstroPlant/sensor-test-scripts`
+
 Use the test script "waterTemp.py" from the directory "sensor-test-scripts"
 
 In the Maxim library you can specify things like resolution...
