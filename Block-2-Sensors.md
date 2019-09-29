@@ -30,12 +30,13 @@ https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ 
 
 For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant GitBook as mentioned above.
  
-$ git clone https://github.com/adafruit/Adafruit_Python_DHT
-$ sudo pip3 install Adafruit_DHT
+`$ git clone https://github.com/adafruit/Adafruit_Python_DHT`
+
+`$ sudo pip3 install Adafruit_DHT`
 
 Use the test script "simpletest.py" from the directory "Adafruit_Python_DHT/examples " Be sure to specify pin = 17 for Raspberry Pi in scripts you test with (instead of what there might be in by default).
 
-For more information you can also look at https://learn.adafruit.com/dht and https://github.com/adafruit/Adafruit_Python_DHT 
+For more information you can also look at [https://learn.adafruit.com/dht](https://learn.adafruit.com/dht) and [https://github.com/adafruit/Adafruit_Python_DHT](https://github.com/adafruit/Adafruit_Python_DHT) 
 
 ## DS18B20
 The DS18B20 sensor should be connected to D4.
