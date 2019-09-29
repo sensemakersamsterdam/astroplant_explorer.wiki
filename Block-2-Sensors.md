@@ -5,7 +5,21 @@ Standard are:
 * BH 1750 for light intensity
 * MH-Z19B for CO2
 
-Software installation is described at [the Astroplant Gitbook pages](https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch) under **step 7: Test sensors**
+Software installation is described at [the Astroplant Gitbook pages](https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch) under **steps 5 to 7: Enabling sensors, Installing software packages and Test sensors**
+
+## General 
+Before we start with connecting specific sensors, it might be good to give some general background, especially if you are new to electronics and sensors. [Otherwise you might skip this part] We will make this into a short video soon, so it will be less reading.
+
+Analogue and digital sensors: 
+It is handy to know the difference. An Arduino has both analogue and digital pins, a Raspberry Pi only digital. 
+Analogue sensors often have 3 pins: Vin (the 3.3 or 5V an Arduino is supplying), Ground and a signal pin which gives a voltage between Vin and 0. To understand how this works we build a simple example: a light sensor.
+For that, we use a photoresistor. With a multi-meter we measure its resistance when dark (3.9 Mega Ohm) and in very bright light (130 Ohm). Notice the large difference. Resistance is easy to measure with a multi-meter, but not directly with an Arduino. We need a voltage divider for that. We connect one leg of the photo resistor to the 5Volt of an Arduino, the other leg to one leg of a resistor of 1 kilo Ohm and the second leg of the resistor to Ground on the Arduino. Now with Ohms law we can calculate the voltage drop over the photoresistor and that over the resistor. If we put a multi-meter over one of those, we can check our calculations. If we use a simple Arduino sketch to measure the analogue pin voltage you will see a value between 0 and 1023. An Arduino has 8-bit analogue to digital convertors on all of its analogue pins. These will present a voltage as a fraction of the supply voltage. (An 8-bit number can have 2^8 values, so is in range between 0 and 1023). A value of 255 means 255/1023 * Vin = 0.25 Vin. If we have a real light-meter we can correlate our readings to Lux of Lumen and we have built our first meter! 
+
+If we want to use an analogue sensor on a Raspberry Pi, we will need a external Analogue to Digital converter like http://wiki.seeedstudio.com/Grove-I2C_ADC/  This 12 bit ADC has 2^12 = 262.144 values, so it has a much higher resolution than the standard Arduino 8-bit ones. 
+
+Digital sensors need to communicate with the computer in a different way. Digital pins can be only 0 or 1, not something in between. However, we have seen that computers can switch very quickly and basically the communication between sensor and computer is a bit like Morse code. The computer sends an instruction and the sensor communicates the result back. This is called ‘serial’ communication. Through the years many protocols have been developed. The Astroplant is using several. Before we look at the specific sensors of the Astroplant we look quickly at one: i2c.
+
+The i2c protocol is very popular and uses 4 wires: VCC and Ground (the 3.3 and 0 Volt power supply), a ‘data’ wire and a ‘clock’ wire. If we think about serial communication as a kind of ‘Morse’, we know of Morse that it is hard to find out at what speed someone is sending and where message parts start. The clock line provides a ‘beat’ for that, so the receiver does not have to guess. In practice communication protocols are a bit more compact and with that more cryptic than sending out nicely readable commands in plain English, but you will get the concept.
 
 ## DHT22
 The DHT22 sensor should be connected to D17.
