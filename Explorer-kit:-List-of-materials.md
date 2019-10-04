@@ -8,6 +8,7 @@
 * Raspberry Pi Zero WH + SD card + spacers/screws 3mm (4x) 
 * Sensemakers Astroplant PCB. (Discription to follow).
 * Astroplant Explorer Kit board (.svg file to be added)
+* connectors / jumper wires
 
 ## Block 2: Sensors
 * Grove DHT22 (for air temperature and humidity)
@@ -15,4 +16,4 @@
 * BH 1750 (for light intensity)
 * MH-Z19B (for CO2)
 * spacers 6mm*2.5 (5x) and screws (10x)
-
+* connectors / jumper wires
