@@ -4,7 +4,7 @@
 * 3x Grove LED's  (green, red, white)
 * 3x Grove Buttons
 * spacers 6x2.5 mm (12x) and screws (24x) 
-* LCD screen + spacers/screws 3mm (4x)
+* LCD screen 16x2 with i2c backpack + spacers/screws 3mm (4x)
 * Raspberry Pi Zero WH + SD card + spacers/screws 3mm (4x) 
 * Sensemakers Astroplant PCB. (Discription to follow).
 * Astroplant Explorer Kit board (.svg file to be added)
