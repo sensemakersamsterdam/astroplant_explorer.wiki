@@ -15,6 +15,8 @@ More info...
 The Grow LEDs in the Astroplant are similar to motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
 More info...
 
+![fading grow led](images/1.jpg)
+
 ## LCD display
 To show status and measurements, the Astroplant has a display. 
 The Explorer has a similar display which can be connected to the I2C bus.
