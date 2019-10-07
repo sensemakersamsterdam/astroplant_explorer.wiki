@@ -18,3 +18,11 @@
 * spacers M2x6 (5x) and screws M2x5(10x)
 * small tiewrap (for attaching CO2 sensor to board)
 * connectors / jumper wires
+
+## Software & libraries
+
+1. Update: sudo apt-get update
+1. Upgrade: sudo apt-get dist-upgrade
+
+
+ 
