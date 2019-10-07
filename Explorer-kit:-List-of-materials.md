@@ -19,10 +19,15 @@
 * small tiewrap (for attaching CO2 sensor to board)
 * connectors / jumper wires
 
-## Software & libraries
+## Software / libraries
 
 1. Update: sudo apt-get update
 1. Upgrade: sudo apt-get dist-upgrade
+1. enable interface settings: camera, SSH, SPI, i2C, 1-wire (check!)
+1. install the grove library. See [grove website](http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/#software)
+1. install astroplant libraries step 6 and 7: https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch
+1. install block 1: git clone https://github.com/sensemakersamsterdam/astroplant_explorer
+
 
 
  
