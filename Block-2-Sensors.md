@@ -3,7 +3,7 @@ Standard are:
 * DHT22 for air temperature and humidity
 * DS18B20 for water temperature
 * BH 1750 for light intensity
-* MH-Z19B for CO2
+* MH-Z19B for CO<sub>2</sub>
 
 Software installation is described at [the Astroplant Gitbook pages](https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch) under **steps 5 to 7: Enabling sensors, Installing software packages and Test sensors**
 
@@ -26,11 +26,9 @@ The i2c protocol is very popular and uses 4 wires: VCC and Ground (the 3.3 and 0
 ## DHT22
 The AstroPlant is using a DHT22 sensor to measure air temperature and humidity. The (white) DHT22 is a more ‘pro’ version, there is also a cheaper but less accurate (blue) version: the DHT11. 
 
-The sensor uses 3 wires: power, ground and a digital input. The DHT22 sensor should be connected to D17. 
-Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that:  
-https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ )
+The DHT22 sensor should be connected to D17. The sensor uses 3 wires: power, ground and a digital input. Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that see [here](https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ ))
 
-For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant GitBook as mentioned above.
+For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant Github as mentioned above.
  
 `$ git clone https://github.com/adafruit/Adafruit_Python_DHT`
 
@@ -41,7 +39,8 @@ Use the test script "simpletest.py" from the directory "Adafruit_Python_DHT/exam
 For more information you can also look at [https://learn.adafruit.com/dht](https://learn.adafruit.com/dht) and [https://github.com/adafruit/Adafruit_Python_DHT](https://github.com/adafruit/Adafruit_Python_DHT) 
 
 ## DS18B20
-The DS18B20 sensor should be connected to D4.
+
+The DS18B20 sensor should be connected to D4. This is our sensor for measuring temperature and especially water temperature, since it is waterproof.
 
 Like the DHT22 sensor it is using the One Wire protocol. (same stuff applies...)
 
