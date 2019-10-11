@@ -28,6 +28,21 @@
 1. install astroplant libraries step 6 and 7: https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch
 1. install block 1: git clone https://github.com/sensemakersamsterdam/astroplant_explorer
 
+## Connecting sensors to the Astroplant HAT
+* i2c (1) => light intensity
+* 12c (2) => lcd
+* i2c (3) => -
+* D4 => water temp
+* D5 => button 1
+* D6 => button 2
+* D7 => button 3
 
+* UART => -
+* D16 => relay
+* D17 => DHT
+* D18 => -
+* D19 => LED (white)
+* D20 => LED (red)
+* D21 => LED (green)
 
  
