@@ -7,6 +7,7 @@ Used in the standard Astroplant to switch fans on or off. Since fans use motors 
 * Opto coupler
 
 In this project we use the Grove Relay. More info [here](http://wiki.seeedstudio.com/Grove-Relay/).
+Connect the relay to D16 and use the script relay.py in the folder block3.
 
 ## Motor driver
 Not used in the standard Astroplant, but if you want to control the speed of fans (fast if it is hot and slow if it is cold) you need some kind of control. We often find these also in robots to control speed and steering.
