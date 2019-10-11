@@ -36,7 +36,6 @@
 * D5 => button 1
 * D6 => button 2
 * D7 => button 3
-
 * UART => -
 * D16 => relay
 * D17 => DHT
