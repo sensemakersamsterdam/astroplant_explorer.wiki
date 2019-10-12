@@ -9,6 +9,8 @@ Used in the standard Astroplant to switch fans on or off. Since fans use motors 
 In this project we use the Grove Relay. More info [here](http://wiki.seeedstudio.com/Grove-Relay/).
 Connect the relay to D16 and use the script relay.py in the folder block3.
 
+You can connect a fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan.
+
 ## Motor driver
 Not used in the standard Astroplant, but if you want to control the speed of fans (fast if it is hot and slow if it is cold) you need some kind of control. We often find these also in robots to control speed and steering.
 Motor drivers can be bought complete, or you can build your own.
