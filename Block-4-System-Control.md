@@ -4,7 +4,7 @@ To get started we make a few modules to learn how to control a Pi.
 
 ## StartUp
 
-At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is often hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. To make this easy we write a little Python script that shows a status in the LCD display. 
+At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. To make this easy we write a little Python script that shows a status in the LCD display. 
 
 The goal is:
 
