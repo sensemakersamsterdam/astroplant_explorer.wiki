@@ -1,12 +1,12 @@
 Apart from sensors that measure things, the Astroplant needs 'actuators' to control things like fans and power LEDs. Actuators are 'outputs', components that set things in motion. Many actuators like motors have a high power demand and can not be directly connected to the pins of a Raspberry Pi. For this we need 'relais' or 'drivers'.
 
-## Relais
+## Relay
 Used in the standard Astroplant to switch fans on or off. Since fans use motors that run (mostly) with higher voltages and with higher (and often irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
-* Mechanical relais
+* Mechanical relay
 * MOS-FET
 * Opto coupler
 
-In this project we use the Grove Relay. More info can be found [here](http://wiki.seeedstudio.com/Grove-Relay/).
+In this project we use the Grove Relay, which is a mechanical relay. More info can be found [here](http://wiki.seeedstudio.com/Grove-Relay/).
 Connect the relay to D16 and use the script relay.py in the folder block3. This script will turn the relay on and off.
 
 You can connect a fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan.
