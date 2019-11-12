@@ -6,8 +6,8 @@ Used in the standard Astroplant to switch fans on or off. Since fans use motors 
 * MOS-FET
 * Opto coupler
 
-In this project we use the Grove Relay. More info [here](http://wiki.seeedstudio.com/Grove-Relay/).
-Connect the relay to D16 and use the script relay.py in the folder block3.
+In this project we use the Grove Relay. More info can be found [here](http://wiki.seeedstudio.com/Grove-Relay/).
+Connect the relay to D16 and use the script relay.py in the folder block3. This script will turn the relay on and off.
 
 You can connect a fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan.
 
