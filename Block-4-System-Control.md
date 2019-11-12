@@ -14,7 +14,10 @@ If the AstroPlant can not find an known network, it will set up an access point 
 
 ## Back ground control
 
-A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either shut-down or reboot. A message in the LCD display should tell the state (going down... rebooting...)
+A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. (A message in the LCD display should tell the state (going down... rebooting...))
+
+Script shutdown_button.py will shutdown the RPi when pressed longer than 5 seconds. 
+Using crontab, this script can be started at boot and will run in the background.
 
 ## Sensor reading
 
