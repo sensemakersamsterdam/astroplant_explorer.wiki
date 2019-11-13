@@ -24,7 +24,6 @@
 1. update: sudo apt-get update
 1. upgrade: sudo apt-get upgrade
 1. enable interface settings: camera, SSH, SPI, i2C, 1-wire. For serial do the following 1) Do not enable login shell, click no 2) enable serial port hardware, click yes.
-1. install the grove library. See [grove website](http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/#software)
 1. install astroplant libraries step 6 and 7: https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch
 1. install software: git clone https://github.com/sensemakersamsterdam/astroplant_explorer
 
