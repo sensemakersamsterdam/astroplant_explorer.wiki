@@ -4,12 +4,31 @@ To get started we make a few modules to learn how to control a Pi.
 
 ## StartUp
 
-At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. To make this easy we write a little Python script that shows a status in the LCD display. 
+At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. 
 
-The goal is:
+###Connected to a known network
+If the AstroPlant is connected to a known network, it shows the SSID and its IP address. To do this, it uses the script showIP.py. 
 
-If the AstroPlant is connected to a known network, it shows the SSID and its IP address.
+If you want to run it at boot, we need a cron job to do that. To start the cronjob, do the following. 
+Start a terminal and type:
 
+$ crontab -e
+
+This will open the crontab editor. Scroll down and add the following line
+
+$ @reboot python3 /home/pi/astroplant_explorer/block4/showIP.py
+
+Then press "CTRL + x" to exit crontab and click "y" to confirm the change.
+
+If you want to test it, you can reboot by entering: 
+
+$ sudo reboot now
+
+After rebooting it will show the IP address and the current time.
+
+ 
+
+###No known network TO DO
 If the AstroPlant can not find an known network, it will set up an access point (with a name like AstroPlantAP + unique number) where you need to connect to and the IP address you can log in to (10.0.0.1 or so).
 
 ## Back ground control
