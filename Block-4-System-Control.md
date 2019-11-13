@@ -14,7 +14,7 @@ Start a terminal and type:
 
 `$ crontab -e`
 
-This will open the crontab editor. Scroll down and add the following line
+This will open the crontab editor. Scroll down and add the following line:
 
 `$ @reboot python3 /home/pi/astroplant_explorer/block4/showIP.py`
 
