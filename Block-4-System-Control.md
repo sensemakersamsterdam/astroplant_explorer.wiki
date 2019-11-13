@@ -12,17 +12,17 @@ If the AstroPlant is connected to a known network, it shows the SSID and its IP 
 If you want to run it at boot, we need a cron job to do that. To start the cronjob, do the following. 
 Start a terminal and type:
 
-`$ crontab -e
+`$ crontab -e`
 
 This will open the crontab editor. Scroll down and add the following line
 
-`$ @reboot python3 /home/pi/astroplant_explorer/block4/showIP.py
+`$ @reboot python3 /home/pi/astroplant_explorer/block4/showIP.py`
 
 Then press "CTRL + x" to exit crontab and click "y" to confirm the change.
 
 If you want to test it, you can reboot by entering: 
 
-`$ sudo reboot now
+`$ sudo reboot now`
 
 After rebooting it will show the IP address and the current time.
 
