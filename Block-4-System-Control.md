@@ -7,7 +7,7 @@ To get started we make a few modules to learn how to control a Pi.
 At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. 
 
 ### Connected to a known network
-If the AstroPlant is connected to a known network, it shows the SSID and its IP address. To do this, it uses the script showIP.py. 
+If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. 
 
 If you want to run it at boot, we need a cron job to do that. To start the cronjob, do the following. 
 Start a terminal and type:
