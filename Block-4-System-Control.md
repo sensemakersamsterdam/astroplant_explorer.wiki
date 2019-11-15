@@ -47,7 +47,9 @@ Csv stands for Comma Separated Value. This is a widely used file format to store
 The csv-file we use has the following fields:
 > Datetime (Y-m-d h:m), temperature, co2, light, humidity
 
-Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. 
+Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading. 
+
+<b>Exercise: open script waterTemp_1x.py (block 4) and compare it with waterTemp.py (block2). What is different? 
 
 We can use crontab to schedule this script. Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
 
