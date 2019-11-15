@@ -38,9 +38,9 @@ Using crontab, this script can be started at boot and will run in the background
 
 ## Sensor reading
 
-At regular intervals all sensors will get read and values stored in a file. We can send these files to the cloud (block 5).
+At regular intervals all sensors will get read and values stored in a file. In block 5 we will send these files to the cloud.
 
-The script csv_writer.py reads the sensors and create a .csv file. Using crontab we can schedule the script at regular intervals, for example every 5 minutes. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss the script in more detail. 
+The script csv_writer.py reads the sensors and creates a .csv file. Using crontab we can schedule the script at regular intervals, for example every 5 minutes. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail. 
 
 Csv stands for Comma Separated Value. This is a widely used file format to store data. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as excel. Comma-separated values file uses a comma to separate values but instead of a comma one can also use semi-colon (;) or dot(.) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record. Each record consists of one or more fields, separated by commas. 
 
@@ -55,7 +55,7 @@ We can use crontab to schedule this script. Crontab uses the time of the Raspber
 
 `$ m h dom mon dow command path/file
 
-Here 'm' stands for minute, 'h' for hour 'dom' for day-of-month, 'mon' for month, 'dow' for day of week. In the example below a script is called every monday at 5 am:
+Here 'm' stands for minute, 'h' for hour, 'dom' for day-of-month, 'mon' for month, 'dow' for day of week. In the example below a script is called every monday at 5 am:
 
 `$ 0 5 * * 1 python3 /home/pi/Desktop/script.py  
 
