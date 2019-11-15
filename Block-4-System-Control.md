@@ -33,12 +33,38 @@ If the AstroPlant can not find an known network, it will set up an access point 
 
 A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. (A message in the LCD display should tell the state (going down... rebooting...))
 
-Script shutdown_button.py will shutdown the RPi when pressed longer than 5 seconds. 
+Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script can be started at boot and will run in the background.
 
 ## Sensor reading
 
-At regular intervals all sensor will get read and values stored in a file (or later send to the back-end). We will use the same software for the Explorer as the official Astroplant.
+At regular intervals all sensors will get read and values stored in a file. We can send these files to the cloud (block 5).
+
+The script csv_writer.py reads the sensors and create a .csv file. Using crontab we can schedule the script at regular intervals, for example every 5 minutes. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss the script in more detail. 
+
+Csv stands for Comma Separated Value. This is a widely used file format to store data. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as excel. Comma-separated values file uses a comma to separate values but instead of a comma one can also use semi-colon (;) or dot(.) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record. Each record consists of one or more fields, separated by commas. 
+
+The csv-file we use has the following fields:
+> Datetime (Y-m-d h:m), temperature, co2, light, humidity
+
+Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. 
+
+We can use crontab to schedule this script. Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
+
+`$ m h dom mon dow command path/file
+
+Here 'm' stands for minute, 'h' for hour 'dom' for day-of-month, 'mon' for month, 'dow' for day of week. In the example below a script is called every monday at 5 am:
+
+`$ 0 5 * * 1 python3 /home/pi/Desktop/script.py  
+
+In the example below a script is read every thirty minutes:
+`$ */30 * * * * python3 /home/pi/Desktop/script.py
+
+In the last example the script is read at 6 AM and 18 PM:
+
+`$ * 6,18 * * * python3 /home/pi/Desktop/script.py
+
+Exercise: open crontab and set the csv_writer.py file to be read every 5 minutes.
 
 ## Actuator control
 
