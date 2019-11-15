@@ -67,7 +67,7 @@ In the last example the script is read at 6 AM and 18 PM:
 
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
 
-<b>Exercise</b>: open crontab and set the csv_writer.py file to be read every 5 minutes.
+<b>Exercise</b>: Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Then open crontab and set the csv_writer.py file to be read every 5 minutes.
 
 ## Actuator control
 
