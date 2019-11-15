@@ -19,6 +19,9 @@
 * small tiewrap (for attaching CO<sub>2</sub> sensor to board)
 * jumper wires and grove connectors 
 
+## Block 3: Actuators
+* Grove Optocoupler Relay (mosfet relay)
+* Grove Relay (mechanical relay) (optional)
 ## Software / libraries
 
 1. update: sudo apt-get update
