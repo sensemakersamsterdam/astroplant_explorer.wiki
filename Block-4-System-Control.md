@@ -58,13 +58,14 @@ Here 'm' stands for minute, 'h' for hour 'dom' for day-of-month, 'mon' for month
 `$ 0 5 * * 1 python3 /home/pi/Desktop/script.py  
 
 In the example below a script is read every thirty minutes:
+
 `$ */30 * * * * python3 /home/pi/Desktop/script.py
 
 In the last example the script is read at 6 AM and 18 PM:
 
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
 
-Exercise: open crontab and set the csv_writer.py file to be read every 5 minutes.
+<b>Exercise</b>: open crontab and set the csv_writer.py file to be read every 5 minutes.
 
 ## Actuator control
 
