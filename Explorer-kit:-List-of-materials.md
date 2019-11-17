@@ -32,19 +32,19 @@
 
 ## Connecting sensors to the Astroplant HAT
 ![De astroplant HAT](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/sensemakers%20hat.jpg)
-* i2c (1) => light intensity
-* 12c (2) => lcd
+* i2c (1) => light intensity sensor
+* 12c (2) => lcd display
 * i2c (3) => -
-* D4 => water temp
+* D4 => water temperature sensor
 * D5 => button 1
 * D6 => button 2
 * D7 => button 3
 * UART => -
-* D16 => relay
-* D17 => DHT
-* D18 => -
-* D19 => LED (white)
+* D16 => relay (fan 1)
+* D17 => DHT air temperature and humidity sensor
+* D18 => LED (green? : far red in AstroPlant)
+* D19 => LED (white) or relay 2 : fan 2 in AstroPlant)
 * D20 => LED (red)
-* D21 => LED (green)
+* D21 => LED (blue)
 
  
