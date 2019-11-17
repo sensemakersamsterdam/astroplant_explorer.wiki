@@ -1,4 +1,4 @@
-Apart from sensors that measure things, the Astroplant needs 'actuators' to control things like fans and power LEDs. Actuators are 'outputs', components that set things in motion. Many actuators like motors have a high power demand and can not be directly connected to the pins of a Raspberry Pi. For this we need 'relais' or 'drivers'.
+Apart from sensors that measure things, the Astroplant needs 'actuators' to control things like fans and power LEDs. Actuators are 'outputs', components that set things in motion. Many actuators like motors have a high power demand and can not be directly connected to the pins of a Raspberry Pi. For this we need 'relays' or 'drivers'.
 
 ## Relay
 Used in the standard Astroplant to switch fans on or off. Since fans often use motors that run with higher voltages and with higher (irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
