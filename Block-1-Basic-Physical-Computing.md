@@ -8,7 +8,6 @@ We use the Grove System for our connectors:
 * Button 2 (SW2) on D6
 * Button 3 (SW3) on D7
 
-Make sure the grove.py library is installed. See [here](http://wiki.seeedstudio.com/Grove_Base_Hat_for_Raspberry_Pi_Zero/#software) for instruction. 
 
 ## LED: a Light Emitting Diode
 LEDs have become quite popular light sources, since they are much more power efficient than classic light bulbs. There are a few things practical to know when using LEDs in circuits:
