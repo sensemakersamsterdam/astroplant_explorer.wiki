@@ -10,7 +10,7 @@ In this project we use the Grove Relay, which is a mechanical relay.
 ![grove relay](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_relay.jpg)
 
 More info can be found [here](http://wiki.seeedstudio.com/Grove-Relay/).
-Connect the relay to D16 and use the script relay.py in the folder block3. This script will turn the relay on and off.
+Connect the relay to D16 and use the script relay.py in the folder block3. This script will switch the relay on and off.
 
 You can connect a small fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When switching the relay, you will switch the fan. Be carefull: larger fans can cause ugly power spikes on the 5V. It is better to power the fan (or any other device that you want to control) completely separate from the Pi. The Grove Relay can even switch a 220V device, but then be carefull with the high voltage connections.
 
