@@ -17,11 +17,11 @@
 * MH-Z19B (for CO<sub>2</sub>)
 * spacers M2x6 (5x) and screws M2x5(10x)
 * small tiewrap (for attaching CO<sub>2</sub> sensor to board)
-* jumper wires and grove connectors 
+* jumper wires and grove connector wires 
 
 ## Block 3: Actuators
-* Grove Optocoupler Relay (mosfet relay)
-* Grove Relay (mechanical relay) (optional)
+* Grove Relay (mechanical relay)
+* Grove Optocoupler MOSFET Relay (optional)
 ## Software / libraries
 
 1. update: sudo apt-get update
