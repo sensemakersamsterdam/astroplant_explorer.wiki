@@ -14,20 +14,24 @@ Connect the relay to D16 and use the script relay.py in the folder block3. This 
 
 You can connect a small fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When switching the relay, you will switch the fan. Be carefull: larger fans can cause ugly power spikes on the 5V. It is better to power the fan (or any other device that you want to control) completely separate from the Pi. The Grove Relay can even switch a 220V device, but then be carefull with the high voltage connections.
 
-A nice alternative for a 'mechanical' relay are the newer solid state relays. 
+A nice alternative for 'mechanical' relays are the newer solid state ones. 
 The Grove Optocoupler MOSFET relay is such a device that has no moving parts.[(details here...)](https://www.seeedstudio.com/Grove-Optocoupler-Relay-M281-p-2923.html)
 
 ![Grove MOSFET optocoupler relay](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_optocoupler_relay.jpg)
 
-Though this relay can NOT be used for 220V it can be used for DC power to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the power and make a fan run at slower speeds. 
+Though this relay can NOT be used for 220V AC it can be used for DC power up to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the power and make a fan run at slower speeds. 
 
 
 ## LED driver
-The Grow LEDs in the Astroplant are similar to motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
-An example of a LED driver is the SparkFun FemtoBuck LED driver. 
+The Grow LEDs in the Astroplant are similar to larger motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
+An example of a LED driver is the SparkFun FemtoBuck LED driver.
+ 
 ![SparkFun FemtoBuck LED Driver](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/sparkfun_led_driver.jpg)
-Notice that it does need a higher voltage (7-36 Volt to start working). An important thing of LED drivers is that they can control the current (instead of the power).
+
+Notice that this driver does need a higher voltage (7-36 Volt to start working). An important thing of LED drivers is that they control the current instead of the voltage.
 When LEDS get hotter, their resistance drops and so the current would increase to a point that they burn through. 
+
+There are also cheaper 1W LED drivers that do work with 5 Volt, like this one:
 
 ![fading grow LED](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/animated.gif)
 
