@@ -19,7 +19,7 @@ The Grove Optocoupler MOSFET relay is such a device that has no moving parts.[(d
 
 ![Grove MOSFET optocoupler relay](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_optocoupler_relay.jpg)
 
-Though this relay can NOT be used for 220V AC it can be used for DC power up to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the power and make a fan run at slower speeds. 
+Though this relay can NOT be used for 220V AC it can be used for DC power up to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the voltage and make a fan run at slower speeds. 
 
 
 ## LED driver
