@@ -2,10 +2,10 @@ Apart from sensors that measure things, the Astroplant needs 'actuators' to cont
 
 ## Relay
 Used in the standard Astroplant to switch fans on or off. Since fans often use motors that run with higher voltages and with higher (irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
-* Mechanical relay
-* Solid State Relay 
+* Mechanical relays
+* Solid State Relays 
 
-In this project we use the Grove Relay, which is a mechanical relay.
+In this project we use the Grove Relay, which is the mechanical type.
  
 ![grove relay](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_relay.jpg)
 
