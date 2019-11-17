@@ -43,7 +43,7 @@
 * D7 => button 3
 * UART => -
 * D16 => relay (fan 1)
-* D17 => DHT air temperature and humidity sensor
+* D17 => air temperature and humidity sensor
 * D18 => LED (green? : far red in AstroPlant)
 * D19 => LED (white) or relay 2 : fan 2 in AstroPlant)
 * D20 => LED (red)
