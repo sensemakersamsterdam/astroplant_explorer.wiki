@@ -24,7 +24,7 @@ Though this relay can NOT be used for 220V AC it can be used for DC power up to 
 
 ## LED driver
 The Grow LEDs in the Astroplant are similar to larger motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
-An example of a LED driver is the SparkFun FemtoBuck LED driver.
+An example of a LED driver is the SparkFun FemtoBuck LED driver. [(details and hook-up guide)](https://learn.sparkfun.com/tutorials/femtobuck-constant-current-led-driver-hookup-guide-v12)
  
 ![SparkFun FemtoBuck LED Driver](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/sparkfun_led_driver.jpg)
 
