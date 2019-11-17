@@ -1,7 +1,7 @@
 Apart from sensors that measure things, the Astroplant needs 'actuators' to control things like fans and power LEDs. Actuators are 'outputs', components that set things in motion. Many actuators like motors have a high power demand and can not be directly connected to the pins of a Raspberry Pi. For this we need 'relais' or 'drivers'.
 
 ## Relay
-Used in the standard Astroplant to switch fans on or off. Since fans use motors that run (mostly) with higher voltages and with higher (and often irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
+Used in the standard Astroplant to switch fans on or off. Since fans often use motors that run with higher voltages and with higher (irregular) currents, it is a bad idea to connect these directly to the Pi GPIO. Relais come in different types:
 * Mechanical relay
 * MOS-FET
 * Opto coupler
@@ -9,21 +9,20 @@ Used in the standard Astroplant to switch fans on or off. Since fans use motors 
 In this project we use the Grove Relay, which is a mechanical relay. More info can be found [here](http://wiki.seeedstudio.com/Grove-Relay/).
 Connect the relay to D16 and use the script relay.py in the folder block3. This script will turn the relay on and off.
 
-You can connect a fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan.
+You can connect a small fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan. Be carefull: larger fans can cause ugly power spikes on the 5V. It is better to power the fan (or other device that you want to control) completely separate from the Pi. The Grove Relay can even switch a 220V device, but then be carefull with the high voltage connections.
 
-## Motor driver
-Not used in the standard Astroplant, but if you want to control the speed of fans (fast if it is hot and slow if it is cold) you need some kind of control. We often find these also in robots to control speed and steering.
-Motor drivers can be bought complete, or you can build your own.
-More info...
+A nice alternative for a 'mechanical' relay are the newer solid state relays. If you compare the Grove Optocoupler relay with the standard one, you will notice that it works with a MOS-FET transistor and a OptoCoupler. Though this relay can NOT be used for 220V it can be used for DC power to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the power and make a fan run at slower speeds. 
+
 
 ## LED driver
 The Grow LEDs in the Astroplant are similar to motors in that they use way more power than a Pi GPIO can deliver. We also want to control the light intensity, so we need to dim the bright light down to the right value.
-More info...
+An example of a LED driver is the SparkFun Pico LED driver. Notice that it does need a higher voltage (7-36 Volt to start working). An important thing of LED drivers is that they can control the current (instead of the power).
+When LEDS get hotter, their resistance drops and so the current would increase to a point that they burn through. 
 
 ![fading grow LED](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/animated.gif)
 
 ## LCD display
 To show status and measurements, the Astroplant has a display. 
 The Explorer has a similar display which can be connected to the I2C bus.
-If you installed the software for the sensors the script for the LCD display is already there.
-You can test the LCD display with the script ... in the directory ...
+If you installed the AstroPlant software for the sensors the testscript for the LCD display is already there.
+[(direct link)](https://github.com/AstroPlant/sensor-test-scripts/blob/master/lcdi2c.py)
