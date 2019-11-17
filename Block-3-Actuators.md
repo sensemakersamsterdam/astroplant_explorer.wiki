@@ -15,7 +15,8 @@ Connect the relay to D16 and use the script relay.py in the folder block3. This 
 You can connect a small fan (or a LED) to the relay. Use a red jumper wire to connect the relay with a 5V GPIO pin. Connect the VCC of the fan with the relay. Connect the ground of the relay to a ground GPIO pin. When controlling the relay, you can control the fan. Be carefull: larger fans can cause ugly power spikes on the 5V. It is better to power the fan (or other device that you want to control) completely separate from the Pi. The Grove Relay can even switch a 220V device, but then be carefull with the high voltage connections.
 
 A nice alternative for a 'mechanical' relay are the newer solid state relays. 
-![Grove MOSFET optocoupler relay](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_optocoupler_relay.jpg)
+![Grove MOSFET optocoupler relay]
+(https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/grove_optocoupler_relay.jpg)
 If you compare the Grove Optocoupler relay with the standard one, you will notice that it works with a MOS-FET transistor and a OptoCoupler. Though this relay can NOT be used for 220V it can be used for DC power to 30V. The nice thing is that it will not 'burn-in' mechanical contacts and can be switched very fast. With PWM it thus is possible to reduce the power and make a fan run at slower speeds. 
 
 
