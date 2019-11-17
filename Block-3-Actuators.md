@@ -36,5 +36,5 @@ The Explorer has a similar display which can be connected to the I2C bus.
 
 ![LCD I2C display](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/LCD-display_S.jpg)
 
-If you installed the AstroPlant software for the sensors the testscript for the LCD display is already there.
+If you installed the AstroPlant software for the sensors, the testscript for the LCD display is already there.
 [(direct link)](https://github.com/AstroPlant/sensor-test-scripts/blob/master/lcdi2c.py)
