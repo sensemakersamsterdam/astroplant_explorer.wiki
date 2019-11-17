@@ -28,9 +28,9 @@ An example of a LED driver is the SparkFun FemtoBuck LED driver. [(details and h
  
 ![SparkFun FemtoBuck LED Driver](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/sparkfun_led_driver.jpg)
 
-Notice that this driver needs a higher voltage (6-36 Volt to start working). An important thing of LED drivers is that they control the current instead of the voltage. When LEDs get hotter, their resistance drops and so the current would increase to a point that they burn through. 
+Notice that this driver needs a higher voltage (6-36 Volt to start working). An important thing of LED drivers is that they control the current instead of the voltage. When LEDs get hotter, their resistance drops and so the current would increase further to a point that they burn through. 
 
-There are also cheaper 1W LED drivers that do work with 5 Volt, like this one:
+There are also cheaper 1W LED drivers that do work with 5 Volt, like the one used in this little experiment:
 
 ![fading grow LED](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/animated.gif)
 
