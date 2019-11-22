@@ -11,7 +11,9 @@ After we start up the Raspberry Pi, several processes will start. These processe
 The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions systemd and systemctl.
 
 ### Connected to a known network
-If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. 
+If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. This script will run at boot in the background.
+
+We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Mostly we use a SSH-client such as PuTTy to connect to the RPi. 
 
 ### No known network TO DO
 If the AstroPlant can not find an known network, it will set up an access point (with a name like AstroPlantAP + unique number) where you need to connect to and the IP address you can log in to (10.0.0.1 or so).
