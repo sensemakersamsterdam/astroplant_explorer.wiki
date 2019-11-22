@@ -8,7 +8,18 @@ At startup a lot is happening, but especially if your Astroplant is running head
 
 After we start up the Raspberry Pi, several processes will start. These processes are scheduled by the manufacturer. Examples of these processes are: starting up the Operating System (OS), connecting with other hardware (such as the monitor) and connecting to a network (if available).
 
-The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions systemd and systemctl.
+### Systemd vs Crontab
+The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. Here we will discuss shortly the differences between these two.
+
+Crontab is short for cron table and is a time based job-scheduler, but it can also run scripts at boot. However,  with crontab we are not able to schedule the order of the processes, we can only start it at boot.  Cron is very easy to use. We can open it by typing 
+`$ crontab -e
+We can then add a line at the bottom with the following structure:
+`$ @reboot python3 /home/your/path/yourfile.py
+
+Systemd is more advanced than crontab. However, it is also harder to learn. With systemd we have control over the order of the processes. If we want to run a python file at boot we have to create two files: the python file AND a service file that runs the python file. 
+
+Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
+
 
 ### Connected to a known network
 If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. This script will run at boot in the background.
@@ -55,6 +66,7 @@ In the example below a script is read every thirty minutes:
 In the last example the script is read at 6 AM and 18 PM:
 
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
+
 
 <b>Exercise</b>: Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Then open crontab and set the csv_writer.py file to be read every 5 minutes.
 
