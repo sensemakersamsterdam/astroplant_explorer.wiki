@@ -12,8 +12,11 @@ After we start up the Raspberry Pi, several processes will start. These processe
 The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. Here we will discuss shortly the differences between these two.
 
 Crontab is short for cron table and is a time based job-scheduler, but it can also run scripts at boot. However,  with crontab we are not able to schedule the order of the processes, we can only start it at boot.  Cron is very easy to use. We can open it by typing 
+
 `$ crontab -e
+
 We can then add a line at the bottom with the following structure:
+
 `$ @reboot python3 /home/your/path/yourfile.py
 
 Systemd is more advanced than crontab. However, it is also harder to learn. With systemd we have control over the order of the processes. If we want to run a python file at boot we have to create two files: the python file AND a service file that runs the python file. 
