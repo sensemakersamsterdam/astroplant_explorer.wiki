@@ -29,7 +29,7 @@ At regular intervals all sensors will get read and values stored in a file. In b
 
 The script csv_writer.py reads the sensors and creates a .csv file. Using crontab we can schedule the script at regular intervals, for example every 5 minutes. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail. 
 
-Csv stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator t. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as excel.
+CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator t. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as excel.
 
 The csv-file record we use has the following fields:
 > Datetime (Y-m-d h:m), temperature, co2, light, humidity
