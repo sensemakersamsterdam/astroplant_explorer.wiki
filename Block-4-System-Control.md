@@ -4,7 +4,7 @@ To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
 ### Example 1: read_all.py
-Starting from the scripts we used in block 2 to test the sensors, we can make a complete script [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log file.
+Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log file.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we chose to make the scripts into modules that can be called from a single `read_all.py` script.
 
 To turn the sensor test scripts into modules we:
