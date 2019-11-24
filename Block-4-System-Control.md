@@ -4,7 +4,7 @@ To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
 ### Example 1 'read_all.py'
-Starting from the scripts we used in block 2 to test the sensors, we can make a complete script to read all sensors and write the measurements to a file. A loop can do this every x minutes, to produce a nice log file.
+Starting from the scripts we used in block 2 to test the sensors, we can make a complete script to read all sensors and write the measurements to a file [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py). A loop can do this every x minutes, to produce a nice log file.
 One way to do this is to concatenate all scripts in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be read from a single 'read_all.py' script.
 
 To turn the sensor test scripts into modules we:
@@ -64,7 +64,8 @@ Systemd is somewhat more recent than crontab. With systemd we have control over 
 
 Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
 
-We added an example of a service file 'read_all.service', which you can copy to /lib/systemd/system/
+We added an example of a service file 'read_all.service', which you can copy to `/lib/systemd/system/`
+
 To start:
  
 `sudo systemctl start read_all.service`
