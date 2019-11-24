@@ -8,7 +8,7 @@ Starting from the scripts we used in block 2 to test the sensors, we can make a 
 One way to do this is to concatenate all scripts in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be called from a single 'read_all.py' script.
 
 To turn the sensor test scripts into modules we:
-* copied the scripts from the original directory into a directory Explorer (/home/pi/Explorer ).
+* copied the scripts from the original directory into a directory Explorer (`/home/pi/Explorer` ).
 * removed the loops from the scripts so that they will do one measurement instead of continuous measurements.
 * out commented print statements in the scripts, so they will not produce output on import
 
