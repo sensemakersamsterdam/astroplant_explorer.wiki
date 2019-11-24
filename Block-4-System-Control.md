@@ -1,5 +1,4 @@
 The Astroplant has a central control that schedules measurements, lighting and other actions. 
-
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
