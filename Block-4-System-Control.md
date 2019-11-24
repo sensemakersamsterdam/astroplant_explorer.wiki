@@ -12,14 +12,14 @@ To turn the sensor test scripts into modules we:
 * removed the loops from the scripts so that they will do one measurement instead of continuous measurements.
 * out commented print statements in the scripts, so they will not produce output on import
 
-Then we made the `read_all.py` script that will **try** every sensor: if a sensor is not responding (because it got disconnected) it will return an exception. By handling the exceptions properly, we can prevent the whole script to hang. If we can't get a measurement, we will note a value 'None'. 'None' is an official Python value and recognised by other scripts. So when plotting a line graph, the plotting routines will not complain about 'incorrect' values, just leave a gap in the graph. 'None' is often better than 0, because 0 could be a valid measurement too.
+Then we made the `read_all.py` script that will **try** every sensor: if a sensor is not responding (for example because it got disconnected) the 'try'/'except' statement will return an exception. By handling the exceptions properly, we can prevent the whole script to hang. If we can't get a measurement, we will note 'None' as value. 'None' is an official Python value and recognised by other scripts. So when plotting a line graph, the plotting routines will not complain about 'incorrect' values, just leave a gap in the graph. 'None' is often better than 0, because 0 could be a valid measurement too.
 
 After the sensors are read we will write it to a log file. We choose a csv file format for this.
 CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as MS Excel. 
 
 Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row. If the file exists we append our measurements as a single row. 
 
-Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `icdi2c.py` script, so it can be used as a module. In this case we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
+Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `lcdi2c.py` script, so it can be used as a module. In the adapted [lcdi2c.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/lcdi2c.py) script we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
 After a measurement, all individual reading are shown one by one. After that, a count down is started until the next measurement.
 
 ### Example 2: csv_writer.py
