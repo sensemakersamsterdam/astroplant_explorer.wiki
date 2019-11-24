@@ -2,14 +2,41 @@ The Astroplant has a central control that schedules measurements, lighting and o
 
 To get started we make a few modules to learn how to control a Pi.
 
-## StartUp
+## Combining the sensor test scripts into one
+### Example 1 'read_all.py'
+Starting from the scripts we used in block 2 to test the sensors, we can make a complete script to read all sensors and write the measurements to a file. A loop can do this every x minutes, so we get a nice log file.
+One way to do this is to concatenate all script in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be read from a single 'read_all.py' script.
 
-At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. 
+To turn the sensor test scripts into modules we:
+* copied the scripts from the original directory into a directory Explorer (/home/pi/Explorer ).
+* removed the loops from the scripts so that they will do one measurement instead of continuous measurements.
+* out commented print statements in the scripts, so they will not produce output on import
 
-After we start up the Raspberry Pi, several processes will start. These processes are scheduled by the manufacturer. Examples of these processes are: starting up the Operating System (OS), connecting with other hardware (such as the monitor) and connecting to a network (if available).
+Then we made a read_all.py script that will **try** every sensor: if a sensor is not responding (because it got disconnected) the whole script will not hang. Instead a value 'None' will be noted. 'None' is an official Python value and recognised by other functions. So when making a line graph, the plotting software will not complain about 'incorrect' values, just leave a gap. 'None' is often better than 0, because 0 can be a correct measurement too.
+
+After the sensors are read we will write it to a log file. We choose a csv file format for this.
+CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as MS Excel. 
+
+Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row. If the file exists we append our measurements as a single row. 
+
+Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original icdi2c.py script, so it can be used as a module. In this case we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
+After a measurement, all individual reading are shown one by one. After that, a count down is started until the next measurement.
+
+### Example 2 'csv_writer.py'
+The script csv_writer.py reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
+
+The csv-file record we use has the following fields:
+
+Datetime (Y-m-d h:m), temperature, co2, light, humidity
+
+Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading.
+
+
+## Starting the script automatically
+The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. 
 
 ### Systemd vs Crontab
-The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. Here we will discuss shortly the differences between these two.
+Here we will discuss shortly the differences between these two.
 
 Crontab is short for cron table and is a time based job-scheduler, but it can also run scripts at boot. However,  with crontab we are not able to schedule the order of the processes, we can only start it at boot.  Cron is very easy to use. We can open it by typing 
 
@@ -33,10 +60,20 @@ However, since we want to run our script at boot we use the command "@reboot". W
 
 `$ @reboot python3 /home/your/path/yourfile.py`
 
-Systemd is more advanced than crontab. However, it is also harder to learn. With systemd we have control over the order of the processes. If we want to run a python file at boot we have to create two files: the python file AND a service file that runs the python file. 
+### Systemd
+Systemd is somewhat more recent than crontab. With systemd we have control over the order of the processes. If we want to run a python file at boot we have to create two files: the python file AND a service file that runs the python file. 
 
 Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
 
+We added an example of a service file 'read_all.service', which you can copy to /lib/systemd/system/
+To start: sudo systemctl start read_all.service
+To stop: sudo systemctl stop read_all.service
+To check: sudo systemctl status read_all.service
+If everything works fine you can configure your service to start automatically on reboot with: sudo systemctl enable read_all.service
+
+
+## WiFi
+Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on.
 
 ### Connected to a known network
 If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. This script will run at boot in the background.
@@ -46,25 +83,21 @@ We can use 'SSH' or Secure Shell to make a connection to the Raspberry from anot
 ### No known network TO DO
 If the AstroPlant can not find an known network, it will set up an access point (with a name like AstroPlantAP + unique number) where you need to connect to and the IP address you can log in to (10.0.0.1 or so).
 
-## Back ground control
+### Back ground control
 
 A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. (A message in the LCD display should tell the state (going down... rebooting...))
 
 Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script can be started at boot and will run in the background.
 
-## Sensor reading
 
-At regular intervals all sensors will get read and values stored in a file. In block 5 we will send these files to the cloud.
 
-The script csv_writer.py reads the sensors and creates a .csv file. Using crontab we can schedule the script at regular intervals, for example every 5 minutes. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail. 
 
-CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator t. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as excel.
 
-The csv-file record we use has the following fields:
-> Datetime (Y-m-d h:m), temperature, co2, light, humidity
 
-Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading. 
+At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. 
+
+# Exercises
 
 <b>Exercise</b>: open script waterTemp_1x.py (block 4) and compare it with waterTemp.py (block2). What is different? 
 
