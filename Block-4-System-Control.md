@@ -65,10 +65,14 @@ Systemd is somewhat more recent than crontab. With systemd we have control over 
 Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
 
 We added an example of a service file 'read_all.service', which you can copy to /lib/systemd/system/
-To start: sudo systemctl start read_all.service
-To stop: sudo systemctl stop read_all.service
-To check: sudo systemctl status read_all.service
-If everything works fine you can configure your service to start automatically on reboot with: sudo systemctl enable read_all.service
+To start: 
+`sudo systemctl start read_all.service`
+To stop: 
+`sudo systemctl stop read_all.service`
+To check: 
+`sudo systemctl status read_all.service`
+If everything works fine you can configure your service to start automatically on reboot with: 
+`sudo systemctl enable read_all.service`
 
 
 ## WiFi
