@@ -3,7 +3,7 @@ The Astroplant has a central control that schedules measurements, lighting and o
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
-### Example 1 'read_all.py'
+### Example 1: read_all.py
 Starting from the scripts we used in block 2 to test the sensors, we can make a complete script to read all sensors and write the measurements to a file [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py). A loop can do this every x minutes, to produce a nice log file.
 One way to do this is to concatenate all scripts in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be read from a single 'read_all.py' script.
 
@@ -22,8 +22,8 @@ Before we write our measurement data to a file, we check if there is already a f
 Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original icdi2c.py script, so it can be used as a module. In this case we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
 After a measurement, all individual reading are shown one by one. After that, a count down is started until the next measurement.
 
-### Example 2 'csv_writer.py'
-The script csv_writer.py reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
+### Example 2: csv_writer.py
+The script csv_writer.py also reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
 
 The csv-file record we use has the following fields:
 
@@ -93,7 +93,7 @@ If the AstroPlant is connected to a known network, it would be nice to show its 
 We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi.
 
 ### No known network: RaspiWiFi
-The official AstroPlant is using RaspiWiFi software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
+The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
 
 ### Alternative back ground control for shutdown and reboot
 
