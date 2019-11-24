@@ -35,8 +35,7 @@ Every time the sensors are read, a new data record (line) is added to the csv-fi
 ## Starting the script automatically
 The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. 
 
-### Systemd vs Crontab
-Here we will discuss shortly the differences between these two.
+### Crontab
 
 Crontab is short for cron table and is a time based job-scheduler, but it can also run scripts at boot. However,  with crontab we are not able to schedule the order of the processes, we can only start it at boot.  Cron is very easy to use. We can open it by typing 
 
