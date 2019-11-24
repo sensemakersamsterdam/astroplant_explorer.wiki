@@ -27,7 +27,7 @@ The script csv_writer.py reads the sensors and creates a .csv file. The script c
 
 The csv-file record we use has the following fields:
 
-Datetime (Y-m-d h:m), temperature, co2, light, humidity
+`Datetime (Y-m-d h:m), temperature, co2, light, humidity`
 
 Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading.
 
