@@ -20,7 +20,7 @@ CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data
 Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row. If the file exists we append our measurements as a single row. 
 
 Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `lcdi2c.py` script, so it can be used as a module. In the adapted [lcdi2c.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/lcdi2c.py) script we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
-After a measurement, all individual reading are shown one by one. After that, a count down is started until the next measurement.
+After a measurement, all individual readings are shown one by one. After that, a count down is started until the next measurement.
 
 ### Example 2: csv_writer.py
 The script csv_writer.py also reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
