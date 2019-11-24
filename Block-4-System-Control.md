@@ -5,14 +5,14 @@ To get started we make a few modules to learn how to control a Pi.
 ## Combining the sensor test scripts into one
 ### Example 1 'read_all.py'
 Starting from the scripts we used in block 2 to test the sensors, we can make a complete script to read all sensors and write the measurements to a file. A loop can do this every x minutes, to produce a nice log file.
-One way to do this is to concatenate all script in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be read from a single 'read_all.py' script.
+One way to do this is to concatenate all scripts in one large file, but that will make it unreadable. Instead we chose to make the scripts into modules that can be read from a single 'read_all.py' script.
 
 To turn the sensor test scripts into modules we:
 * copied the scripts from the original directory into a directory Explorer (/home/pi/Explorer ).
 * removed the loops from the scripts so that they will do one measurement instead of continuous measurements.
 * out commented print statements in the scripts, so they will not produce output on import
 
-Then we made a read_all.py script that will **try** every sensor: if a sensor is not responding (because it got disconnected) the whole script will not hang. Instead a value 'None' will be noted. 'None' is an official Python value and recognised by other functions. So when making a line graph, the plotting software will not complain about 'incorrect' values, just leave a gap. 'None' is often better than 0, because 0 can be a correct measurement too.
+Then we made a read_all.py script that will **try** every sensor: if a sensor is not responding (because it got disconnected) it will return an exception. By handling the exception properly we can prevent the whole script to hang. If we can't get a measurement we will note a value 'None'. 'None' is an official Python value and recognised by other scripts. So when plotting a line graph, the plotting routines will not complain about 'incorrect' values, just leave a gap in the graph. 'None' is often better than 0, because 0 could be a valid measurement too.
 
 After the sensors are read we will write it to a log file. We choose a csv file format for this.
 CSV stands for Comma Separated Value. Csv-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. Csv-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as MS Excel. 
@@ -75,26 +75,24 @@ If everything works fine you can configure your service to start automatically o
 Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on.
 
 ### Connected to a known network
-If the AstroPlant is connected to a known network, it shows the IP address. To do this, it uses the script showIP.py. This script will run at boot in the background.
+If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
+(with cron or systemd) 
 
 We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi.
 
-### No known network TO DO
-If the AstroPlant can not find an known network, it will set up an access point (with a name like AstroPlantAP + unique number) where you need to connect to and the IP address you can log in to (10.0.0.1 or so).
+### No known network: RaspiWiFi
+The official AstroPlant is using RaspiWiFi software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
 
-### Back ground control
+### Alternative back ground control for shutdown and reboot
 
 A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. (A message in the LCD display should tell the state (going down... rebooting...))
 
 Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script can be started at boot and will run in the background.
 
+## Actuator control (still to do)
 
-
-
-
-
-At startup a lot is happening, but especially if your Astroplant is running headless (without a monitor) it is hard to tell what is going on. When you want to log in remotely, you need to know if the Astroplant is connected and what IP address it is assigned to. 
+We will use a cron job to control the LED lights and fans of the explorer. In the future this might be changed into an interface at the back-end (where you can define 'grow light recipes')
 
 # Exercises
 
@@ -118,7 +116,3 @@ In the last example the script is read at 6 AM and 18 PM:
 
 
 <b>Exercise</b>: Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Then open crontab and set the csv_writer.py file to be read every 5 minutes.
-
-## Actuator control
-
-We will use a cron job to control the LED lights and fans of the explorer. I the future this might be changed into an interface at the back-end (where you can define 'grow light recipes')
