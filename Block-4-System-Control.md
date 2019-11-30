@@ -102,9 +102,15 @@ A background script will listen to the state of buttons 2 and 3. If one of these
 Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script can be started at boot and will run in the background.
 
-## Actuator control (still to do)
+## Actuator control
 
-We will use a cron job to control the LED lights and fans of the explorer. In the future this might be changed into an interface at the back-end (where you can define 'grow light recipes')
+A script actuator_control.py controls the LEDs and fans of the AstroPlant Explorer. In this basic version the timing of the LEDs is still hardcoded. Every minute the script evaluates if the light settings have to be changed. (Fans are always on)
+
+The alternative script actuator_control2.py does the same, but uses a 'light recipe' in json format.
+In future it is possible to adapt this to read an external file, so we can specify lighting conditions without changing the python code.
+
+To start up automatically a service file could be made, similar to that for read_all.py
+
 
 # Exercises
 
