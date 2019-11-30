@@ -82,26 +82,6 @@ If everything works fine you can configure your service to start automatically o
 
 `sudo systemctl enable read_all.service`
 
-
-## WiFi
-Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on.
-
-### Connected to a known network
-If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
-(with cron or systemd) 
-
-We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi.
-
-### No known network: RaspiWiFi
-The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
-
-### Alternative back ground control for shutdown and reboot
-
-A background script will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. (A message in the LCD display should tell the state (going down... rebooting...))
-
-Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
-Using crontab, this script can be started at boot and will run in the background.
-
 ## Actuator control
 
 A script actuator_control.py controls the LEDs and fans of the AstroPlant Explorer. In this basic version the timing of the LEDs is still hardcoded. Every minute the script evaluates if the light settings have to be changed. (Fans are always on)
@@ -111,6 +91,27 @@ In future it is possible to adapt this to read an external file, so we can speci
 
 To start up automatically a service file could be made, similar to that for read_all.py
 
+
+## WiFi
+Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on.
+
+### Connected to a known network
+If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
+(with cron or systemd) 
+
+(update: code to read the IP address has been added to read_all.py It now will show the IP address during the first 10 seconds after start-up)
+
+We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
+
+### No known network: RaspiWiFi
+The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
+
+### Alternative background control for safe shutdown
+
+In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. 
+
+Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
+Using crontab, this script can be started at boot and will run in the background.
 
 # Exercises
 
