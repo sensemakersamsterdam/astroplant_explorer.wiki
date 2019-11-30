@@ -2,7 +2,7 @@ The Astroplant has a central control that schedules measurements, lighting and o
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
-### Example 1: read_all.py
+### read_all.py
 Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we chose to make the scripts into modules that can be called from a single `read_all.py` script.
 
@@ -22,7 +22,7 @@ Because it is nice to know what is going on, we also show the measurements on th
 After a measurement, all individual readings are shown one by one. 
 After that, a count down is started until the next measurement.
 
-### Example 2: csv_writer.py
+### alternative: csv_writer.py
 The script csv_writer.py also reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
 
 The csv-file record we use has the following fields:
@@ -32,7 +32,7 @@ The csv-file record we use has the following fields:
 Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading.
 
 
-## Starting the script automatically
+## Starting a Python script automatically
 The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. 
 
 ### Crontab
@@ -101,17 +101,17 @@ If the AstroPlant is connected to a known network, it would be nice to show its 
 
 (update: code to read the IP address has been added to read_all.py It now will show the IP address during the first 10 seconds after start-up)
 
-We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
+We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your Raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
 
 ### No known network: RaspiWiFi
 The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
 
 ### Alternative background control for safe shutdown
 
-In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If one of these is pressed lang enough, the Astroplant will either reboot or shutdown. 
+In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If button 3 is pressed lang enough, the Astroplant will either reboot to Access Point mode, if button 2 is pressed lang enough, the Astroplant will shutdown safely. Notice a considerable delay might occur. 
 
 Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
-Using crontab, this script can be started at boot and will run in the background.
+Using crontab, this script could also be started at boot and will run in the background.
 
 # Exercises
 
