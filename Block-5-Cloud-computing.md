@@ -2,7 +2,7 @@ To get data together from several Astroplants throughout the world and to analys
 
 ## Sending the data
 ![image working of read_all.py]
-(https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/Astroplant Explorer.jpg)
+(https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/Astroplant_Explorer.jpg)
 
 ## Visualising the data
 ...
