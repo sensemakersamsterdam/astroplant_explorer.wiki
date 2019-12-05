@@ -22,7 +22,7 @@ So, how to make a fork:
         * First click the **number** right to the Fork button. This shows a list of all existing forks. If your GitHub User Name is already in the list, you have created a fork in the past. No need to create a new one. Just press the name of your repository on the right hand side of your user name in the list and you will teleport right to your own fork's web-page.
         * If you don't have fork yet, just press the **Fork** button.  GitHub may ask you where to create the fork; select your own username if this happens. And presto - GitHub will create your own fork and teleport you there. 
 
-So, now you have your very own copy... 
+So, now you have your very own copy...<br/>And somewhat below the top of the page the difference between Sensemaker's official repo and yours is shown: ![diff-bar](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/fork_behind.PNG)<br/>There are various ways to re-synchronise your fork to Sensemaker's. This and more is discussed in [[repository synchronisation]].
 
 
 
