@@ -1,4 +1,9 @@
 # How to share
 
 ### GitHub
-If you want to contribute you will do so on GitHUb. To do this GitHub and Sensemakers Amsterdam need to know whom you are.  So you'll need a GitHUub account. If you already have one, great.  And if you still need one [GitHub's subscribe](https://github.com/join) page will help you. Please make sure you pick a decent password. And it won't harm to enable two factor security
+If you want to contribute you will do so on GitHUb. To do this GitHub and Sensemakers Amsterdam need to know whom you are.  So you'll need a GitHUub account. If you already have one, great.  And if you still need one [GitHub's subscribe](https://github.com/join) page will help you. Please make sure you pick a decent password. And it won't harm to enable two factor security too. If you have an account you can [update security here](https://github.com/settings/security). Don't forget to create a recovery option for your 2FA.
+
+You will use the `git` command line tool to access the GitHub Astroplant Explorer repository from the command line on your RasPi and your PC. If you have enabled 2FA your GitHub password won't work for `git`; you'll need to [create and use a Personal Access Token.](https://help.github.com/en/github/authenticating-to-github/creating-a-personal-access-token-for-the-command-line)
+
+### Git
+Now you have your GitHub account and your Personal Access Token, you will need to install `git`.  You will need it on your Astroplant Explorer's RasPi and if you also use a PC or Notebook with a nice Python editor, you will need git on there as well.  Since git is quite common for development, it may already be present on your machine(s). To verify type `git --version` from a command window.  When `git`  reports a version number, you already have it; but if you don't remember installing it, it may be a good idea to re-install to get the last version. So if you don't have `git` or want to upgrade, please follow [these instructions for Linux/Mac/WIndows](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git). For the RasPi use the Linux/Debian procedure.
