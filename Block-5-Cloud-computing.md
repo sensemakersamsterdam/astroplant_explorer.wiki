@@ -3,8 +3,6 @@ To get data together from several Astroplants throughout the world and to analys
 ## Sending the data
 To send the data we use a protocol called MQTT. MQTT or Message Queue Telemetry Transport is a publish-subscribe protocol widely used in the Internet of Things. With this protocol we can send the sensor data to the SURF cloud platform. 
 
-![image_Astroplant Explorer(1)](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/Astroplant Explorer(1).jpg)
-
 ## Visualising the data
 
 
