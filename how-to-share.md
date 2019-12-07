@@ -15,14 +15,14 @@ To maintain your own Astroplant Explorer code with your modification and additio
 So, how to make a fork:
 *  If you haven't logged on to GitHub, please do.  On the upper right of this web-page you can see if you are already logged-in. And if not there is a log-in button there
 *  Next open [Sensemakers' Astroplant Explorer repository](https://github.com/sensemakersamsterdam/astroplant_explorer).
-*  At the top-right you will see these buttons: ![Watch_Fork_Button](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/watch_fork_button.PNG).
+*  At the top-right you will see these buttons: ![Watch_Fork_Button](images/watch_fork_button.PNG).
    *  If you see the Watch button, please press it to get news about the official repository. If it shows Unwatch, you are already watching.
    * If you see the Star button and you like the Astroplant Explorer repo, please press the button. If it says Unstar, you are already liking the repo.
    * Now the fork:
         * First click the **number** right to the Fork button. This shows a list of all existing forks. If your GitHub User Name is already in the list, you have created a fork in the past. No need to create a new one. Just press the name of your repository on the right hand side of your user name in the list and you will teleport right to your own fork's web-page.
         * If you don't have fork yet, just press the **Fork** button.  GitHub may ask you where to create the fork; select your own username if this happens. And presto - GitHub will create your own fork and teleport you there. 
 
-So, now you have your very own copy...<br/>And somewhat below the top of the page the difference between Sensemaker's official repo and yours is shown: ![diff-bar](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/fork_behind.PNG)<br/>There are various ways to re-synchronise your fork to Sensemaker's. This and more is discussed in [[repository synchronisation]].
+So, now you have your very own copy...<br/>And somewhat below the top of the page the difference between Sensemaker's official repo and yours is shown: ![diff-bar](images/fork_behind.PNG)<br/>There are various ways to re-synchronise your fork to Sensemaker's. This and more is discussed in [[repository synchronisation]].
 
 
 
