@@ -3,7 +3,7 @@ To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
 ### read_all.py
-Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log.
+Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script [read_all.py](block%204/read_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we chose to make the scripts into modules that can be called from a single `read_all.py` script.
 
 To turn the sensor test scripts into modules we:
@@ -18,7 +18,7 @@ CSV stands for Comma Separated Value. CSV-files use a comma to seperate the data
 
 Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row. If the file exists we append our measurements as a single row. 
 
-Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `lcdi2c.py` script, so it can be used as a module. In the adapted [lcdi2c.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/lcdi2c.py) script we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
+Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `lcdi2c.py` script, so it can be used as a module. In the adapted [lcdi2c.py](block%204/lcdi2c.py) script we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
 After a measurement, all individual readings are shown one by one. 
 After that, a count down is started until the next measurement.
 
@@ -64,7 +64,7 @@ Systemd is somewhat more recent than crontab. With systemd we have control over 
 
 Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
 
-We added an example of a service file [read_all.service](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/block%204/read_all.service), which you can copy to `/lib/systemd/system/`
+We added an example of a service file [read_all.service](block%204/read_all.service), which you can copy to `/lib/systemd/system/`
 
 To start:
  
