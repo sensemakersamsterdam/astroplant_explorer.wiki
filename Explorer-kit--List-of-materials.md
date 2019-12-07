@@ -33,7 +33,7 @@
 1. install software: git clone https://github.com/sensemakersamsterdam/astroplant_explorer
 
 ## Connecting sensors to the Astroplant HAT
-![De astroplant HAT](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/images/sensemakers%20hat.jpg)
+![De astroplant HAT](images/sensemakers%20hat.jpg)
 * i2c (1) => light intensity sensor
 * 12c (2) => lcd display
 * i2c (3) => -
