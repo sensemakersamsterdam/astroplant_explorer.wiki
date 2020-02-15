@@ -12,7 +12,7 @@ In case of the example it is 'YourNameHere', which you of course have to replace
 
 In the back-end the data will be imported automatically into an Influx database
 
-(Detailed documentation about pho mqtt can be found on [https://www.eclipse.org/paho/clients/python/](https://www.eclipse.org/paho/clients/python/) )
+(Detailed documentation about paho mqtt can be found on [https://www.eclipse.org/paho/clients/python/](https://www.eclipse.org/paho/clients/python/) )
 
 ## Visualising the data
 If your data is in the database, you should be able to see it on [grafana.sensemakersams.org](https://grafana.sensemakersams.org/d/BQjQi9KZk/workshop2019?orgId=1&refresh=10s). The data is public, but you can play with the devices to show and the time period of which you want to see data. 
