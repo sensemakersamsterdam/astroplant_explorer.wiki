@@ -10,16 +10,15 @@ To make sure your data will be labeled as yours: you need to specify it as part 
 In case of the example it is 'YourNameHere', which you of course have to replace with your own name.
 (note it occurs twice in the code). 
 
-In the back-end the data will be processed automatically into an influx database
+In the back-end the data will be imported automatically into an Influx database
 
 (Detailed documentation about pho mqtt can be found on [https://www.eclipse.org/paho/clients/python/](https://www.eclipse.org/paho/clients/python/) )
 
 ## Visualising the data
+If your data is in the database, you should be able to see it on [grafana.sensemakersams.org](https://grafana.sensemakersams.org/d/BQjQi9KZk/workshop2019?orgId=1&refresh=10s). The data is public, but you can play with the devices to show and the time period of which you want to see data. 
 
+If you want to build your own dashboard (for instance to define gauges and graphs for other sensors you added ask David Salek, for a username and password for this.
 
 
 ## Analysing the data
-...
-
-## Publishing data
-...
+Another way to use your sensor data is to access it with Jupiter notebooks and do calculations. The website is [jupyter.sensemakersams.org](https://jupyter.sensemakersams.org/hub/user/won/). Again here you will need credentials to get access from David. 
