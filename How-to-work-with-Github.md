@@ -24,6 +24,10 @@ So, how to make a fork:
 
 So, now you have your very own copy...<br/>And somewhat below the top of the page the difference between Sensemaker's official repo and yours is shown: ![diff-bar](images/fork_behind.PNG)<br/>There are various ways to re-synchronise your fork to Sensemaker's. This and more is discussed in [[repository synchronisation]].
 
+# Repository (re-)synchronisation
+### Sync your fork against Sensemaker's official repo
+Sorry, **work in progress**.  But have a look here: [Syncing-your-fork-to-the-original-repository](https://github.com/KirstieJane/STEMMRoleModels/wiki/Syncing-your-fork-to-the-original-repository-via-the-browser).
 
+If you are **100% sure** that an old fork has never been used or sensibly changed and you do not have dependent clones on your local machines it may be easiest to just permanently toss away your own copy and then fork again.
 
  
