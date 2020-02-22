@@ -30,4 +30,5 @@ Sorry, **work in progress**.  But have a look here: [Syncing-your-fork-to-the-or
 
 If you are **100% sure** that an old fork has never been used or sensibly changed and you do not have dependent clones on your local machines it may be easiest to just permanently toss away your own copy and then fork again.
 
- 
+ ## Links
+[learn azure](https://docs.microsoft.com/nl-nl/learn/paths/intro-to-vc-git/)
