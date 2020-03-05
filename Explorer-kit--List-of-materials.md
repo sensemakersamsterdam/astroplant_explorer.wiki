@@ -25,10 +25,17 @@
 * Grove connector wires and Grove to Dupont (female) wire
 
 ## Software / libraries
-
+Open a command line interface and do the following:
 1. update: `sudo apt-get update`
 1. upgrade: `sudo apt-get upgrade`
-1. enable interface settings: camera, SSH, i2C, 1-wire. For serial do the following 1) Enable serial port hardware, click yes. 2) Do not enable login shell, click no.
+1. Change the interface settings:
+2. Type 'sudo raspi-config' and a window will open. 
+2. Choose `5 Interfacing Options`and do the following
+3. enable camera
+3. enable SSH
+3. enable i2C
+3. For serial do the following 1) Enable serial port hardware, click yes. 2) Do not enable login shell, click no.
+3. enable 1-wire
 1. install software. Follow the 'git' instruction on this wiki and do `git clone https://github.com/sensemakersamsterdam/astroplant_explorer`
 
 ## Connecting sensors to the Astroplant HAT
