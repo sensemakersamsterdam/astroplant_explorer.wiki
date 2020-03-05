@@ -5,7 +5,7 @@
 * 3x Grove Buttons
 * spacers M2x6 (12x) and screws M2x5 (24x) 
 * Raspberry Pi Zero WH + SD card + spacers/screws 2.5 mm (4x) 
-* Sensemakers Astroplant PCB. (for image see below).
+* Sensemakers Astroplant hat. (for image see below).
 * Astroplant Explorer Kit board (.svg file to be added)
 * Grove connector wires
 
