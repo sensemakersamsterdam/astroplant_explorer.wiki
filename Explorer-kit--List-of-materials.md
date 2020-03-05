@@ -29,7 +29,7 @@
 1. update: `sudo apt-get update`
 1. upgrade: `sudo apt-get upgrade`
 1. enable interface settings: camera, SSH, i2C, 1-wire. For serial do the following 1) Enable serial port hardware, click yes. 2) Do not enable login shell, click no.
-1. install software: git clone https://github.com/sensemakersamsterdam/astroplant_explorer
+1. install software. Follow the 'git' instruction on this wiki and do `git clone https://github.com/sensemakersamsterdam/astroplant_explorer`
 
 ## Connecting sensors to the Astroplant HAT
 ![De astroplant HAT](images/sensemakers%20hat.jpg)
