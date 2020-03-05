@@ -15,4 +15,4 @@ Inspired by the Snips developer kit, we developed a perforated board on which a 
 Teachers can decide on their own project approach, depending on the age, knowledge and interest of students involved. Several building blocks will be made available with documentation, code and (if necessary) additional hardware. Since the Astroplant is using a Raspberry Pi, some knowledge of Linux (Raspbian) and Python is recommended. 
 
 # How to contribute
-If you decided to buy a kit, you will be programming it in Python 3. And you may be creating new things. Perhaps you are optimizing code. Or you attach new, better or cheaper sensors. Or optimize plant growth control algorithms.  The community will benefit from your work if you share this on GitHub.  Follow this [[how to share]] link and start contributing.
+If you decided to buy a kit, you will be programming it in Python 3. And you may be creating new things. Perhaps you are optimizing code. Or you attach new, better or cheaper sensors. Or optimize plant growth control algorithms.  The community will benefit from your work if you share this on our GitHub.
