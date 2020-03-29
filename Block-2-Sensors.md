@@ -48,7 +48,7 @@ The DS18B20 sensor should be connected to D4. This is our sensor for measuring t
 
 Like the DHT22 sensor it is using the One Wire protocol.
 
-A script to test the sensor is supplied in the learning_stuff directory: waterTemp.py
+A script to test the sensor is supplied in the learning_stuff directory: [waterTemp.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/waterTemp.py)
 
 
 In the Maxim library you can specify things like resolution...
@@ -65,18 +65,19 @@ Make sure different sensors have unique I2C-adresses.
 
 You can see which addresses are in use by the command 'i2cdetect -y 1'
 
-Use the test script "bh1750.py" from the directory "sensor-test-scripts"
+Use the test script "[bh1750.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/bh1750.py)"
 
 More information on the I2C protocol can be found at https://learn.adafruit.com/adafruits-raspberry-pi-lesson-4-gpio-setup/configuring-i2c 
 
 More info on the sensor: https://www.raspberrypi-spy.co.uk/2015/03/bh1750fvi-i2c-digital-light-intensity-sensor/ 
 
 ## MH-Z19B
-The MH-Z19B sensor is a bit different that it uses 5Volt (where all the other sensor work on the standard 3.3V of the Raspberry Pi). Fortunately there are a couple of 5V pins on the GPIO which you can use.
-We advise not to use the Grove connectors here but 4 Dupont jumper wires to 5V, GND, TX (14) and RX (15).
+The MH-Z19B sensor is a bit different that it uses 5Volt (where all the other sensor work on the standard 3.3V of the Raspberry Pi). Because of this we made a small adapter board with a boost converter.
+The converter will boost the 3.3V to 5V. 
+You can connect this adapter board with a Grove cable to the UART connector.
 
 The UART protocol uses to wires one from TX (transmit) of the sensor to RX (read) from the Pi, and another from RX of the sensor to TX of the Pi. 
 
-Use the test script "co2.py" from the directory "sensor-test-scripts"
+Use the test script "[co2.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/co2.py)"
 
 More info on the MH-Z19B sensor can be found at https://github.com/UedaTakeyuki/mh-z19 
