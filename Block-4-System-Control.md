@@ -98,7 +98,7 @@ In the last example the script is read at 6 AM and 18 PM:
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
 
 ## Step 4: Led and fan control
-A script led_control_from_light_recipe.py controls the LEDs of the AstroPlant Explorer. It uses an external file 'light_recipe.json' to read the required light settings for a day.
+A script [led_control_from_light_recipe.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/LED_control_from_light_recipe.py) controls the LEDs of the AstroPlant Explorer. It uses an external file '[light_recipe.json](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/light_recipe.json)' to read the required light settings for a day.
 
 ### Exercise
 Try to combine this script with the script you made to read the sensors and display/write the measurements. What do you think is better: to run these processes after each other or in parallel?
