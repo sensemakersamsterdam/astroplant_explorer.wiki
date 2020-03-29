@@ -97,14 +97,14 @@ In the last example the script is read at 6 AM and 18 PM:
 
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
 
-## Step 4: Led and fan control
+## Step 4: Add LED and fan control
 A script [led_control_from_light_recipe.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/LED_control_from_light_recipe.py) controls the LEDs of the AstroPlant Explorer. It uses an external file '[light_recipe.json](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/light_recipe.json)' to read the required light settings for a day.
 
 ### Exercise
 Try to combine this script with the script you made to read the sensors and display/write the measurements. What do you think is better: to run these processes after each other or in parallel?
 
 
-## Step 5: Managing the WiFi 
+## Step 5: Add WiFi connection management
 Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on. So if you move your Explorer to another location and start it up, you will not see to what network it connects and what IP address it is given. That will make it very difficult to access it remotely.
 You can add some scripts that sart up at boot, to avoid that you will be locked out.
 
