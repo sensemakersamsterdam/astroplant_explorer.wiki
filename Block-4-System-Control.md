@@ -1,7 +1,7 @@
 The Astroplant has a central control that schedules measurements, lighting and other actions. 
 To get started we make a few modules to learn how to control a Pi.
 
-## Combining the sensor test scripts into one
+## Combining the separate sensor test scripts into one central control script
 ### step 1
 Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script to read all sensors and display the measurements on the LCD display. With a loop in your script, you can repeat this every x minutes.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we use the test scripts as modules that can be called from the central script.
@@ -101,11 +101,11 @@ In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will l
 Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script could also be started at boot and will run in the background.
 
-# Exercises
+## Exercise
+Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Test it separately first.
 
-<b>Exercise</b>
-
-We can use crontab to schedule any script. Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
+Now you can open crontab and set the csv_writer.py script to be run every 5 minutes.
+Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
 
 `$ m h dom mon dow command path/file
 
@@ -122,4 +122,3 @@ In the last example the script is read at 6 AM and 18 PM:
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
 
 
-<b>Exercise</b>: Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Then open crontab and set the csv_writer.py file to be read every 5 minutes.
