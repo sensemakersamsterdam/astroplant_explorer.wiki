@@ -1,9 +1,9 @@
 We connect LEDs and buttons to the same GPIO pins as with the ‘official’ Astroplant.
 
 We use the Grove System for our connectors:
-* LED White D19
+* LED Green D18
 * LED Red on D20
-* LED Green on D21
+* LED Blue on D21
 * Button 1 (SW1) on D5
 * Button 2 (SW2) on D6
 * Button 3 (SW3) on D7
