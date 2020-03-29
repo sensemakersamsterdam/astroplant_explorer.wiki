@@ -2,34 +2,26 @@ The Astroplant has a central control that schedules measurements, lighting and o
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the sensor test scripts into one
-### read_and_write_all.py
-Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script [read_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_process/read_and_write_all.py) to read all sensors and write the measurements to a file . A loop can do this every x minutes, to produce a nice log.
-One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we chose to make the scripts into modules that can be called from a single `read_all.py` script.
+### step 1
+Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script to read all sensors and display the measurements on the LCD display. With a loop in your script, you can repeat this every x minutes.
+One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we use the test scripts as modules that can be called from the central script.
 
-To turn the sensor test scripts into modules we:
-* copied the scripts from the original directory into a directory Explorer (`/home/pi/Explorer` ).
-* removed the loops from the scripts so that they will do one measurement instead of continuous measurements.
-* out commented print statements in the scripts, so they will not produce output on import
+To use the sensor test scripts as modules it is important that these contain a function that you can call.
+For example the light sensor script bh1750.py has a function **readLight()** that returns a value.
+To import the script from the central script use '**import bh1750**' (notice that you omit the .py) 
+To read the sensor from the central script then use '**bh1750.readLight()**'
 
-Then we made the `read_and_write_all.py` script that will **try** every sensor: if a sensor is not responding (for example because it got disconnected) the 'try'/'except' statement will return an exception. By handling the exceptions properly, we can prevent the whole script to hang. If we can't get a measurement, we will note 'None' as value. 'None' is an official Python value and recognised by other scripts. So when plotting a line graph, the plotting routines will not complain about 'incorrect' values, just leave a gap in the graph. 'None' is often better than 0, because 0 could be a valid measurement too.
+To prevent the script to hang if one sensor is not responding, you can use a 'try'/'except' statement that will return an exception. 
 
-After reading all sensors, we will write the values to a log file. We choose the CSV file format for this.
+### step 2
+Since you do not want to monitor your Astroplant all the time yourself, you could write all measurements to a logfile. We choose the CSV file format for this.
 CSV stands for Comma Separated Value. CSV-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. CSV-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as MS Excel. 
 
-Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row. If the file exists we append our measurements as a single row. 
+Before we write our measurement data to a file, we check if there is already a file with the given file name: if not we make one and add a header row, with `Datetime (Y-m-d h:m), temperature, humidity, co2, light, water temperature`. If the file already exists we append our measurements as a additional row. 
 
-Because it is nice to know what is going on, we also show the measurements on the LCD display. For this we first adapt (a copy of) the original `lcdi2c.py` script, so it can be used as a module. In the adapted [lcdi2c.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_process/lcdi2c.py) script we made a 'display' function with 3 arguments: 'text on line 1', 'text on line 2', 'seconds to show the message'.
-After a measurement, all individual readings are shown one by one. 
-After that, a count down is started until the next measurement.
+An example can be found as [read_and_write_all.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/read_and_write_all.py)
 
-### alternative: csv_writer.py
-The script [csv_writer.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_process/csv_writer.py) also reads the sensors and creates a .csv file. The script csv_writer.py does not read the sensors by itself, but uses 4 other scripts (from block 2) to do this. We will now discuss this script in more detail.
-
-The csv-file record we use has the following fields:
-
-`Datetime (Y-m-d h:m), temperature, co2, light, humidity`
-
-Every time the sensors are read, a new data record (line) is added to the csv-file. Using the datetime we know the exact time of the reading. As we have seen in block 2, the scripts for the sensors have a 'while loop' and continueously read the sensor data. However, for our csv-file one reading is enough. Therefore we have changed the 4 scripts to produce only one reading.
+Or alternative: [csv_writer.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/csv_writer.py) 
 
 
 ## Starting a Python script automatically
@@ -64,27 +56,28 @@ Systemd is somewhat more recent than crontab. With systemd we have control over 
 
 Two good resources on systemd can be found on the [raspberry pi website](https://www.raspberrypi.org/documentation/linux/usage/systemd.md) and in [this blog post](https://www.raspberrypi-spy.co.uk/2015/10/how-to-autorun-a-python-script-on-boot-using-systemd/)
 
-We added an example of a service file [read_and_write_all.service](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_process/read_and_write_all.service), which you can copy to `/lib/systemd/system/`
+We added an example of such a service file [read_and_send_all.service](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/read_and_send_all.service), which you can adapt.
+To use a script first copy it to `/lib/systemd/system/`
 
 To start:
  
-`sudo systemctl start read_all.service`
+`sudo systemctl start read_and_send_all.service`
 
 To stop: 
 
-`sudo systemctl stop read_all.service`
+`sudo systemctl stop read_and_send_all.service`
 
 To check: 
 
-`sudo systemctl status read_all.service`
+`sudo systemctl status read_and_send_all.service`
 
 If everything works fine you can configure your service to start automatically on reboot with: 
 
-`sudo systemctl enable read_all.service`
+`sudo systemctl enable read_and_send_all.service`
 
 ## Actuator control
 
-A script actuator_control.py controls the LEDs and fans of the AstroPlant Explorer. It uses an external file 'light_recipe.json' to read the required light en fan settings for a day.
+A script led_control_from_light_recipe.py controls the LEDs and fans of the AstroPlant Explorer. It uses an external file 'light_recipe.json' to read the required light en fan settings for a day.
 
 To start up automatically a service file could be made, similar to that for read_and_write_all.py
 
@@ -95,8 +88,6 @@ Since most of the Astroplant Explorers will run headless (that is without monito
 ### Connected to a known network
 If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
 (with cron or systemd) 
-
-(update: code to read the IP address has been added to read_and_write_all.py It now will show the IP address during the first 10 seconds after start-up)
 
 We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your Raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
 
@@ -112,9 +103,9 @@ Using crontab, this script could also be started at boot and will run in the bac
 
 # Exercises
 
-<b>Exercise</b>: open script waterTemp_1x.py (block 4) and compare it with waterTemp.py (block2). What is different? 
+<b>Exercise</b>
 
-We can use crontab to schedule this script. Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
+We can use crontab to schedule any script. Crontab uses the time of the Raspberry Pi to start a certain script. Cron uses the following structure:
 
 `$ m h dom mon dow command path/file
 
