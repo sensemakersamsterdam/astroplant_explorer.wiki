@@ -104,7 +104,7 @@ A script [led_control_from_light_recipe.py](https://github.com/sensemakersamster
 Try to combine this script with the script you made to read the sensors and display/write the measurements. What do you think is better: to run these processes after each other or in parallel?
 
 
-## Managing the WiFi 
+## Step 5: Managing the WiFi 
 Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on. So if you move your Explorer to another location and start it up, you will not see to what network it connects and what IP address it is given. That will make it very difficult to access it remotely.
 You can add some scripts that sart up at boot, to avoid that you will be locked out.
 
