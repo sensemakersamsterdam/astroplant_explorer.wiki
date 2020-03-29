@@ -1,11 +1,10 @@
 The Explorer kit uses the same basic sensors as the 'real' Astroplant. We also use the exact same software libraries to be as compatible as possible. Off course the Explorer is meant to experiment so there is plenty of room to add different sensors (to compare them with the standard ones or investigate other aspects.)
 Standard are:
-* DHT22 for air temperature and humidity
+* DHT22 for air temperature and humidity (alternative BME280)
 * DS18B20 for water temperature
 * BH 1750 for light intensity
 * MH-Z19B for CO<sub>2</sub>
 
-Software installation is described at [the Astroplant Gitbook pages](https://astroplant.gitbook.io/join-mission/astroplant-software/building-your-software-from-scratch) under **steps 5 to 7: Enabling sensors, Installing software packages and Test sensors**
 
 ## General 
 Before we start with connecting specific sensors, it might be good to give some general background, especially if you are new to electronics and sensors. [Otherwise you might skip this General part] We will make this into a short video soon, so it will be less reading.
@@ -28,27 +27,29 @@ The AstroPlant is using a DHT22 sensor to measure air temperature and humidity. 
 
 The DHT22 sensor should be connected to D17. The sensor uses 3 wires: power, ground and a digital input. Communication between sensor and the Raspberry Pi is done via One Wire protocol which has to be enabled in the Rasp-config.  (for more information how to do that see [here](https://www.raspberrypi-spy.co.uk/2018/02/enable-1-wire-interface-raspberry-pi/ ))
 
-For the DHT22 we use the python libraries from Adafruit. To download and install, follow the steps on the Astroplant Github as mentioned above.
- 
-`$ git clone https://github.com/adafruit/Adafruit_Python_DHT`
+For the DHT22 we use a Python library from Adafruit. To download and install, use the following command: 
 
 `$ sudo pip3 install Adafruit_DHT`
 
-Use the test script "simpletest.py" from the directory "Adafruit_Python_DHT/examples " Be sure to specify pin = 17 in the test script(s) instead of what there might be in by default.
+Use the script "[DHT22.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/DHT22.py)" to test your sensor. Be aware that the DHT22 might sometimes give an erroneous value.
 
 For more information you can also look at [https://learn.adafruit.com/dht](https://learn.adafruit.com/dht) and [https://github.com/adafruit/Adafruit_Python_DHT](https://github.com/adafruit/Adafruit_Python_DHT) 
+
+## BME280
+Alternatively you can also use a BME280 sensor to read air temperature, humidity and pressure. This sensor is not standard in the official Astroplant Maker kit, but it is supported in its software. Because it is more reliable, precise and cheaper, it is in some Explorer kits instead of the DHT22.
+
+The BME280 sensor is an i2c sensor, so you can connect it with 4 wires to one of the i2c connectors. (Black=GND, Red=VCC, White=SDA, Yellow=SCL)
+
+You can test the software with [bme280.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/bme280.py)
 
 ## DS18B20
 
 The DS18B20 sensor should be connected to D4. This is our sensor for measuring temperature and especially water temperature, since it is waterproof.
 
-Like the DHT22 sensor it is using the One Wire protocol. (same stuff applies...)
+Like the DHT22 sensor it is using the One Wire protocol.
 
-The software is supplied as part of the Astroplant sensor scripts:  
+A script to test the sensor is supplied in the learning_stuff directory: waterTemp.py
 
-`$ git clone https://github.com/AstroPlant/sensor-test-scripts`
-
-Use the test script "waterTemp.py" from the directory "sensor-test-scripts"
 
 In the Maxim library you can specify things like resolution...
 
