@@ -22,7 +22,7 @@ Grove LED-components have a resistor that you can adjust by turning a screw: if 
 
 First we play around to make one LED light up: 
 * Connect LED to D20 (colour does not really matter but in the Astroplant D20 is for the red LEDs).
-* Write a python script LED.py to blink the LED or look [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_component/LED.py).
+* Write a python script LED.py to blink the LED or look [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/LED.py).
 
 For more background look at:
 [https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins)
@@ -35,8 +35,8 @@ The buttons are 'push buttons' that temporarily make a contact. With buttons a f
 
 Here we connect a button to use it as input.
 Connect button to D05
-Write a python script to use a button as input or us [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_component/switch.py) code.
-Then adapt this python script to switch the LED we connected earlier on and off to make it into something like [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_component/switchLED.py).
+Write a python script to use a button as input or us [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/switch.py) code.
+Then adapt this python script to switch the LED we connected earlier on and off to make it into something like [this](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/switchLED.py).
 
 For more background look at:
 [https://raspberrypihq.com/use-a-push-button-with-raspberry-pi-gpio/](https://raspberrypihq.com/use-a-push-button-with-raspberry-pi-gpio/)
@@ -46,7 +46,7 @@ The pins on a Raspberry Pi are all digital: they are either High (3.3V) or Low (
 * In the standard software libraries for the Pi, there are already ways provided to do PWM. You have to specify the switching frequency and the 'duty cycle' (the percentage the thing is 'on')
 * When you read about PWM you may notice there is a difference between software and hardware PWM: With software PWM the main processor is involved with the switching (so since it also has to do other things this might go not as smooth), with hardware PWM there are dedicated circuits that control the switching.
 
-Write a python script to change the intensity of a LED between 20 and 100 percent (and back) (or copy the code [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/by_component/pwmLED.py).
+Write a python script to change the intensity of a LED between 20 and 100 percent (and back) (or copy the code [here](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/pwmLED.py).
 
 For more background look at:
 [https://www.mbtechworks.com/projects/raspberry-pi-pwm.html ](https://www.mbtechworks.com/projects/raspberry-pi-pwm.html )
