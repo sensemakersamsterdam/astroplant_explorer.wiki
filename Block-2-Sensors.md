@@ -76,6 +76,8 @@ The MH-Z19B sensor is a bit different that it uses 5Volt (where all the other se
 The converter will boost the 3.3V to 5V. 
 You can connect this adapter board with a Grove cable to the UART connector.
 
+![image CO2 adapter board](images/co2_sensor_board.jpg)
+
 The UART protocol uses to wires one from TX (transmit) of the sensor to RX (read) from the Pi, and another from RX of the sensor to TX of the Pi. 
 
 Use the test script "[co2.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/co2.py)"
