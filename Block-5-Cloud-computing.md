@@ -1,6 +1,6 @@
 To get data together from several Astroplants throughout the world and to analyse these, we use a central Cloud platform at SURF. Here all data is stored and ready to visualise or analyse. Much information about this platform can be found at the Sensemakers Github under [sensemakers-iot-platform](https://github.com/sensemakersamsterdam/sensemakers-iot-platform).
 
-## Sending the data
+##Step 1: Sending the data
 To send the data we use a protocol called MQTT. MQTT or Message Queue Telemetry Transport is a publish-subscribe protocol widely used in the Internet of Things. With this protocol we can send the sensor data to the SURF cloud platform. 
 
 The specific MQTT python module we use is **paho-mqtt** which you can install with 'pip3 install paho-mqtt'. 
@@ -14,11 +14,11 @@ In the back-end the data will be imported automatically into an Influx database
 
 (Detailed documentation about paho mqtt can be found on [https://www.eclipse.org/paho/clients/python/](https://www.eclipse.org/paho/clients/python/) )
 
-## Visualising the data
+## Step 2: Visualising the data
 When your data is in the database, you should be able to see it on [grafana.sensemakersams.org](https://grafana.sensemakersams.org/d/BQjQi9KZk/workshop2019?orgId=1&refresh=10s). The data is public, but you can play with the devices to show and the time period of which you want to see data. 
 
 If you want to build your own dashboard (for instance to define gauges and graphs for other sensors you added ask David Salek, for a username and password for this.
 
 
-## Analysing the data
+## Step 3: Analysing the data
 Another way to use your sensor data is to access it with Jupiter notebooks and do calculations. The website is [jupyter.sensemakersams.org](https://jupyter.sensemakersams.org/hub/user/won/). Again here you will need credentials to get access from David. 
