@@ -2,7 +2,7 @@ The Astroplant has a central control that schedules measurements, lighting and o
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the separate sensor test scripts into one central control script
-### step 1
+### Step 1 Read and display all
 Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script to read all sensors and display the measurements on the LCD display. With a loop in your script, you can repeat this every x minutes.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we use the test scripts as modules that can be called from the central script.
 
@@ -13,7 +13,10 @@ To read the sensor from the central script then use '**bh1750.readLight()**'
 
 To prevent the script to hang if one sensor is not responding, you can use a 'try'/'except' statement that will return an exception. 
 
-### step 2
+### Exercise
+Try if you can make a script yourself that displays all measurements on the LCD in a loop (once a minute)
+
+## Step 2 Read and write all
 Since you do not want to monitor your Astroplant all the time yourself, you could write all measurements to a logfile. We choose the CSV file format for this.
 CSV stands for Comma Separated Value. CSV-files use a comma to seperate the data fields. Instead of a comma, you can use a semi-colon (;) or other delimitator. A CSV file stores tabular data (numbers and text) in plain text. Each line of the file is a data record and each record consists of one or more fields. CSV-files can be opened with either text-editors, such as Notepad or MS Word, or with spreadsheets, such as MS Excel. 
 
@@ -24,11 +27,10 @@ An example can be found as [read_and_write_all.py](https://github.com/sensemaker
 Or alternative: [csv_writer.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/csv_writer.py) 
 
 
-## Starting a Python script automatically
+## Step 3: Starting your script automatically on boot
 The Raspberry Pi's operating system Raspbian enables us to add extra processes to the start up schedule. We can do this with the functions crontab or systemd. 
 
 ### Crontab
-
 Crontab is short for cron table and is a time based job-scheduler, but it can also run scripts at boot. However,  with crontab we are not able to schedule the order of the processes, we can only start it at boot.  Cron is very easy to use. We can open it by typing 
 
 `$ crontab -e`
@@ -75,33 +77,7 @@ If everything works fine you can configure your service to start automatically o
 
 `sudo systemctl enable read_and_send_all.service`
 
-## Actuator control
-
-A script led_control_from_light_recipe.py controls the LEDs and fans of the AstroPlant Explorer. It uses an external file 'light_recipe.json' to read the required light en fan settings for a day.
-
-To start up automatically a service file could be made, similar to that for read_and_write_all.py
-
-
-## WiFi
-Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on.
-
-### Connected to a known network
-If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
-(with cron or systemd) 
-
-We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your Raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
-
-### No known network: RaspiWiFi
-The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
-
-### Alternative background control for safe shutdown
-
-In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If button 3 is pressed lang enough, the Astroplant will either reboot to Access Point mode, if button 2 is pressed lang enough, the Astroplant will shutdown safely. Notice a considerable delay might occur. 
-
-Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
-Using crontab, this script could also be started at boot and will run in the background.
-
-## Exercise
+### Exercise
 Open the csv_writer.py file with an editor to check the code. Make sure the path of the 4 scripts to read the sensors is right. Test it separately first.
 
 Now you can open crontab and set the csv_writer.py script to be run every 5 minutes.
@@ -120,5 +96,32 @@ In the example below a script is read every thirty minutes:
 In the last example the script is read at 6 AM and 18 PM:
 
 `$ * 6,18 * * * python3 /home/pi/Desktop/script.py
+
+## Step 4: Led and fan control
+A script led_control_from_light_recipe.py controls the LEDs of the AstroPlant Explorer. It uses an external file 'light_recipe.json' to read the required light settings for a day.
+
+### Exercise
+Try to combine this script with the script you made to read the sensors and display/write the measurements. What do you think is better: to run these processes after each other or in parallel?
+
+
+## Managing the WiFi 
+Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on. So if you move your Explorer to another location and start it up, you will not see to what network it connects and what IP address it is given. That will make it very difficult to access it remotely.
+
+### Connected to a known network
+If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
+(with cron or systemd) 
+
+We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your Raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
+
+### No known network: RaspiWiFi
+The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi) software to make it easy to connect to your AstroPlant even if it is in a new environment and has no credentials for the local network. With a push on a button, the Pi will set up its own access point (with a SSID name like "AstroPlant AP" ) to which you can connect. When connected you can use any webbrowser to go to a webpage (on 10.0.0.1) , choose the name of the local network from a list, type in the Passkey, and restart the Pi which will show up nicely on the local network.
+
+### Alternative background control for safe shutdown
+In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If button 3 is pressed lang enough, the Astroplant will either reboot to Access Point mode, if button 2 is pressed lang enough, the Astroplant will shutdown safely. Notice a considerable delay might occur. 
+
+Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
+Using crontab, this script could also be started at boot and will run in the background.
+
+
 
 
