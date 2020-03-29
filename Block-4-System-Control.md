@@ -2,7 +2,7 @@ The Astroplant has a central control that schedules measurements, lighting and o
 To get started we make a few modules to learn how to control a Pi.
 
 ## Combining the separate sensor test scripts into one central control script
-### Step 1 Read and display all
+## Step 1 Read and display all
 Starting from the scripts we used in block 2 to test the individual sensors, we can make a complete script to read all sensors and display the measurements on the LCD display. With a loop in your script, you can repeat this every x minutes.
 One way to do this is to concatenate all original test scripts in one large script, but that will make it unreadable. Instead we use the test scripts as modules that can be called from the central script.
 
@@ -106,10 +106,11 @@ Try to combine this script with the script you made to read the sensors and disp
 
 ## Managing the WiFi 
 Since most of the Astroplant Explorers will run headless (that is without monitor and keyboard) it might be hard to know what is going on. So if you move your Explorer to another location and start it up, you will not see to what network it connects and what IP address it is given. That will make it very difficult to access it remotely.
+You can add some scripts that sart up at boot, to avoid that you will be locked out.
 
 ### Connected to a known network
-If the AstroPlant is connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script showIP.py. This script should be started automatically at boot in the background.
-(with cron or systemd) 
+If the AstroPlant is (automatically) connected to a known network, it would be nice to show its IP address at start-up. To do this, you can use the script [showIP.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/showIP.py). This script should be started automatically at boot in the background.
+(with cron or a systemd service like [show_ip_at_startup.service](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/show_ip_at_startup.service)) 
 
 We can use 'SSH' or Secure Shell to make a connection to the Raspberry from another computer, for example your laptop. With SSH you can send commands to your Raspberry, for example to read sensors. Normally we use a SSH-client such as PuTTy to connect to the RPi. VNC is also a great way to control your Pi remotely, but be aware that a Pi Zero might be pretty slow on that.
 
@@ -119,7 +120,7 @@ The official AstroPlant is using [RaspiWiFi](https://github.com/jasbur/RaspiWiFi
 ### Alternative background control for safe shutdown
 In the 'official' AstroPlant a background script (adapted from RaspiWiFi) will listen to the state of buttons 2 and 3. If button 3 is pressed lang enough, the Astroplant will either reboot to Access Point mode, if button 2 is pressed lang enough, the Astroplant will shutdown safely. Notice a considerable delay might occur. 
 
-Script shutdown_button.py will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
+Script [shutdown_button.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/miscellaneous/shutdown_button.py) will shutdown the RPi when pressed button 3 is pressed down for 5 seconds. 
 Using crontab, this script could also be started at boot and will run in the background.
 
 
