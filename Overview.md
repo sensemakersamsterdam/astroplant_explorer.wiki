@@ -6,3 +6,5 @@ Hence a new stack is under development, specifically for the **Astroplant Explor
 * a framework that can be used over and over, that allows you to concentrate on setting up your experiment, and not to waste time on all kinds of device idiosyncrasies. Unless you like the low level fiddling with bits and bytes. Then you are welcome to contribute to the libraries.
 * a library with driver sub-programs for all the sensors on the board as well as for newly proposed sensor types.
 * lots of demo's to help you figuring out how a device can be used on its own or perhaps interacting with another device.  How programs can communicate, with each other; perhaps on the same RasPi Explorer board or perhaps with other boards in the network. And of course with backends like the Sensemakers' backend at Surf-Sara.
+
+To learn more, start at [[Concepts & structure]].
