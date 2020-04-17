@@ -10,4 +10,9 @@ On a Raspberry Pi with Python as the program language there are multiple ways of
     * The pub-sub model is good for complicated and adaptive plumbing of components in your application.
     * MQTT always communicates over TCP/IP connections. So the communication partners can be on the same machine (like the AE RasPi, but also on other machines.  Only requirement is that the need a TCP/IP connection. This allows networks of Astroplant Explorers, but also perhaps specific sensors with their own processor like an ESP8266.  Even Arduino's can use MQTT.
     * MQTT is slow compared to other mechanisms, but more than fast enough for our purpose. We currently do no real-time work on the AE.  And if we are going to, we would not use the Pi for this but rather a dedicated co-processor.
+    * MQTT uses text based messaging. This means that you can tap into the message stream and just read what is going on; what data is being exchanged between the programs.
 
+# MQTT
+So what is MQTT?  It is a protocol to implement a Message Broker.  A Message Broker is a program to exchange messages between other programs, called the Clients of the Message Broker.  So MQTT is a protocol, not a program. To use MQTT for communication, you'll need a program that implements the MQTT protocol.  There are many.  Quite popular is Mosquitto. There are Linux, Windows and Mac versions. But there are more. And the Clients need to talk MQTT too. Here is even more to choose. For the Astroplant we will use **Mosquitto** as our broker on the Pi and also on the Sensemakers Backend at Surf-Sara. In Python on the Pi we will use the Paho client implementation.  
+
+**_UNDER CONSTRUCTION_** 
