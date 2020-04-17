@@ -1,4 +1,4 @@
-Back to [Phase 2: improvements & extensions](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Phase-2:-improvements-&-extensions)
+Back to [Phase 2: improvements & extensions - New Software](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Phase-2:-improvements-&-extensions)
 
 1. [[Button]]
 1. [[Button and LED]]
