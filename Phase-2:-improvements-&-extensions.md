@@ -1,8 +1,4 @@
-All our improvements here
-
 # New Software
-
-Gijs' Proposal for new software:
 
 1. [[Overview]]
 1. [[Concepts & structure]]
