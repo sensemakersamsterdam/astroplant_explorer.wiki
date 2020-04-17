@@ -12,4 +12,4 @@
         1. [[Shutdown button]]
     1. [[MQTT demos]]
 
-    1. [[SampleApplication]]
+    1. [[Sample Application]]
