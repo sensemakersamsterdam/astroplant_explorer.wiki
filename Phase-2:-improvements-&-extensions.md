@@ -4,10 +4,10 @@ All our improvements here
 
 Gijs' Proposal for new software:
 
-1. Overview
-1. Concepts & structure
-1. Lib
-    1. Drivers
+1. [Overview]
+1. [Concepts & structure]
+1. [Library]
+    1. [Drivers]
     1. Utilities
 1. Demos
     1. Basic
