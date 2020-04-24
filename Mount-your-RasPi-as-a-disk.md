@@ -1,4 +1,3 @@
-## Mount your RasPi as a disk
 We can run the Samba server on the RasPi and export a folder. You then can mount this folder on your desktop or laptop and use files on both platforms.
 Caveats:
 * You need a reasonably fast connection. WiFi is OK.
