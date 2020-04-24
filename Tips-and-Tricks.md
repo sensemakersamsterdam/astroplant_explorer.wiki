@@ -30,13 +30,18 @@ create mask=0777
 directory mask=0777
 public=no
 ```
-1. Create a Samba username (pi) and password.
+6. Create a Samba username (pi) and password.
 
-`sudo smbpasswd -a pi`
-1. Restart Samba and get the share going.
-`sudo systemctl restart smbd`
-1. Now on your host machine it is time to mount and test-drive the share.
+    `sudo smbpasswd -a pi`
+7. Restart Samba and get the share going.
+
+    `sudo systemctl restart smbd`
+8. Now on your host machine it is time to mount and test-drive the share.
    * On Windows you can use "map a network drive". The share name would be
     `\\172.1.1.1\ae_pi_home`
-   You would need to use "connect using different credentials". The credentials are
-    `\raspberrypi\the_password_you_have_chosen_in`
+    You would need to use "connect using different credentials". The user-name will be
+    `\raspberrypi\pi` and when prompted for the password, use the one from stap 6.
+   * On Mac **Mac guru wanted to try and document**
+   * On linux **Someone invited to figure this out and document. You'll need "cifs" support in the kernel and get the "cifs-util" package with apt.**
+   * On WSL-1 (with Ubuntu) under Windows 10.  First mount the share as described under Windows. Then in WSL add the following line (in the example disk j is used) in /etc/fstab.
+`j:      /mnt/j  drvfs    rw,noatime,uid=1000,gid=1000   0       0`
