@@ -19,14 +19,24 @@ SO here is the recipe, with thanks to [[raspberry-pi-samba article]](https://pim
 1. Now we need some assumptions:
     * I assume you will export your complete $home directory for user "pi".  This normally is /home/pi. But you can use any other. So in the below I'll assume "/home/pi"
     * Your desktop needs the IP address or DNS name of your Pi. Each time when you open the share after reboot. So the address should be stable. If you use DHCP, make sure the server reserves the IP address for your RasPi. If you use a local DNS, you may also enter the IP address there, and use a local name (perhaps the hostname of your Pi), but working with the IP address is ok too. Below I'll use "172.1.1.1".
-    * You'll need the hostname of the Pi for logon to the share. So if you have planned to change it, do it now.  In the below I'll assume "raspberrypi".
+    * You'll need the hostname of the Pi for logon to the share. So if you have planned to change it, do it now.  In the below I'll assume "raspberrypi". To read your hostname you can use `hostname -I`.
     * The share needs a name. I'll use "ae_pi_home".
-1.  Now **sudo**-edit the Samba config file `/etc/samba/smb.conf` with your favorite editor. Add the following stuff at the end.
+1.  Now **sudo**-edit the Samba config file `/etc/samba/smb.conf` with your favorite editor. Add the following stuff **at the end**.
 
-```[pimylifeupshare]
-path = /home/pi/shared
+```[ae_pi_home]
+path = /home/pi
 writeable=Yes
 create mask=0777
 directory mask=0777
-public=no```
+public=no
+```
+1. Create a Samba username (pi) and password.
 
+`sudo smbpasswd -a pi`
+1. Restart Samba and get the share going.
+`sudo systemctl restart smbd`
+1. Now on your host machine it is time to mount and test-drive the share.
+   * On Windows you can use "map a network drive". The share name would be
+    `\\172.1.1.1\ae_pi_home`
+   You would need to use "connect using different credentials". The credentials are
+    `\raspberrypi\the_password_you_have_chosen_in`
