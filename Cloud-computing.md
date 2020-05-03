@@ -21,4 +21,4 @@ If you want to build your own dashboard (for instance to define gauges and graph
 
 
 ## Step 3: Analysing the data
-Another way to use your sensor data is to access it with Jupiter notebooks and do calculations. The website is [jupyter.sensemakersams.org](https://jupyter.sensemakersams.org/hub/user/won/). Again here you will need credentials to get access from David. 
+Another way to use your sensor data is to access it with Jupyter notebooks and do calculations. The website is [jupyter.sensemakersams.org](https://jupyter.sensemakersams.org/hub/user/won/). Again here you will need credentials to get access from David. A good way to start learning about Jupyter Notebooks is to do the courses on Data Visualisation and Pandas at [Kaggle](https://www.kaggle.com/learn/overview)
