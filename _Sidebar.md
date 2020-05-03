@@ -10,6 +10,8 @@ Basic
 Advanced
 1. [[Overview]]
 2. [[Concepts-and-structure]]
+3. [[Lib]]
+4. [[Demos]]
 
 Tips-and-Tricks
 1. [[Explorer-kit--List-of-materials]]
