@@ -1,4 +1,4 @@
-Apart form a learning tool, the Explorer kit is also intended to experiment with different sensors. Especially when the (relative) cheap standard sensors are not performing well, it would be good to experiment with alternatives.  Also when additional measurements are required, the explorer board is a nice base for development.
+Apart form a learning tool, the Explorer kit is also intended to experiment with different sensors. Especially when the (relative) cheap standard sensors are not performing well, it would be good to experiment with alternatives.  When additional measurements are required, the explorer board can also be a nice base for development.
 
 ### Air
 The most common things to measure at air in a greenhouse are air temperature, relative humidity and CO2
