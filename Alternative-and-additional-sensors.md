@@ -24,11 +24,14 @@ One idea to measure or estimate the light characteristic is by use of a spectrom
 We also have a [uFire PAR sensor](https://www.ufire.co/par/) to compare with the BF1750 under different light conditions.
 
 ### Water
-A waterproof version of the DS18B20 is included with every Astroplant kit and actually doing pretty well. So far there is no reason to look for alternatives. The uFire pH and eC sensors come with a similar sensor for temperature compensation.
+
+To estimate the concentration of nutrients in a hydroponic system, eC and pH are often measured. The water temperature is then needed for temperature compensation. Water level can be practical to prevent the system running dry.
 
 [uFire pH sensor](https://www.ufire.co/ph/)
 
 [uFire conductivity sensor](https://www.ufire.co/ec/)
+
+A waterproof version of the DS18B20 is included with every Astroplant kit and actually doing pretty well. So far there is no reason to look for alternatives. The uFire pH and eC sensors come with a similar sensor for temperature compensation.
 
 Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate some check is useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
 
