@@ -12,7 +12,12 @@ Advanced
 2. [[Concepts-and-structure]]
 3. Lib
     - [[Drivers]]
+    - [[Utilities]]
 4. [[Demos]]
+    - [[Basic]]
+    - [[Advanced]]
+    - [[MQTT-demo]]
+    - [[Sample-Application]]
 
 Tips-and-Tricks
 1. [[Explorer-kit--List-of-materials]]
