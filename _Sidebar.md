@@ -7,7 +7,7 @@
 4. [[System-Control]]
 5. [[Cloud-computing]]
 
-****[[Advanced software]]
+**[[Advanced software]]**
 1. [[Overview]]
 2. [[Concepts-and-structure]]
 3. Lib
@@ -19,7 +19,7 @@
     - [[MQTT-demos]]
     - [[Sample-Application]]
 
-****Tips-and-Tricks
+**Tips-and-Tricks**
 1. [[Explorer-kit--List-of-materials]]
 2. [[How to contribute and work with GitHub]]
 3. [[Mount your RasPi as a disk]]
