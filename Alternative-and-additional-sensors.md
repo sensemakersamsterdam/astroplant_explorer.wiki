@@ -8,9 +8,10 @@ The most common things to measure at air in a greenhouse are air temperature, re
 **MH Z19B versus SE-11** : people who have been working with CO2 sensors for a long time have expressed doubts about the use of the cheap MH Z19B sensor for this purpose. A 'relative' affordable alternative seems to be the SenseAir Sunrise SE-11. Again we will do a comparison to see what 'makes sense for this application'
 
 ### Light
-Light measurements for plant...
+Most light sensors (like the ‘standard’ BH1750) are intended to measure what the human eye is sensible to, but that is not the same as what plants use for photosynthesis. Instead of lux and lumen, growers measure PAR or PPFD.
+There are special meters, but these are expensive (around 3000 Euro) so the question is: “what do we need to measure for our experiments?” and “Can we find affordable methods /sensors to do these measurements”. When characteristics of the light is known, it is possible to find a relation between lux and PPFD, but if not measurements can be pretty meaningless.
 
-More background on lighting metrics can be found in [this article](https://fluence.science/science-articles/horticulture-lighting-metrics/)
+More background on lighting metrics can be found in [this article](https://fluence.science/science-articles/horticulture-lighting-metrics/) or [here (in Dutch)](https://www.foodplanting.com/2018/10/22/licht-en-planten-bepalen-of-een-plant-voldoende-licht-krijgt-met-een-lichtmeter/)
 
 Looking for an affordable approach...
 
