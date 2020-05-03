@@ -9,7 +9,7 @@ The most common things to measure at air in a greenhouse are air temperature, re
 
 ### Light
 Most light sensors (like the ‘standard’ BH1750) are intended to measure what the human eye is sensible to, but that is not the same as what plants use for photosynthesis. Instead of Lux and Lumen, growers measure PAR or PPFD.
-There are special meters for this, but these are expensive (around 3000 Euro) so the question is: “what do we need to measure for our experiments?” and “can we find affordable sensors to do so”. When characteristics of the light is known, it is possible to find a relation between Lux and PPFD, but if not, measurements can be pretty meaningless.
+There are special meters for this, but most are expensive (around 3000 Euro) so the question is: “what do we need to measure for our experiments?” and “can we find affordable sensors to do so”. When characteristics of the light is known, it is possible to find a relation between Lux and PPFD, but if not, measurements can be pretty meaningless.
 
 More background on lighting metrics can be found in [”About PAR, PPF and PPFD, understanding the Metrics”](https://fluence.science/science-articles/horticulture-lighting-metrics/) and [“bepalen of een plant voldoende licht krijgt met een lichtmeter” (in Dutch)](https://www.foodplanting.com/2018/10/22/licht-en-planten-bepalen-of-een-plant-voldoende-licht-krijgt-met-een-lichtmeter/)
 
