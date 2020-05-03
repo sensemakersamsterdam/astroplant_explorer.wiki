@@ -8,20 +8,18 @@ The most common things to measure at air in a greenhouse are air temperature, re
 **MH Z19B versus SE-11** : people who have been working with CO2 sensors for a long time have expressed doubts about the use of the cheap MH Z19B sensor for this purpose. A 'relative' affordable alternative seems to be the SenseAir Sunrise SE-11. Again we will do a comparison to see what 'makes sense for this application'
 
 ### Light
-Most light sensors (like the ‘standard’ BH1750) are intended to measure what the human eye is sensible to, but that is not the same as what plants use for photosynthesis. Instead of Lux and lumen, growers measure PAR or PPFD.
+Most light sensors (like the ‘standard’ BH1750) are intended to measure what the human eye is sensible to, but that is not the same as what plants use for photosynthesis. Instead of Lux and Lumen, growers measure PAR or PPFD.
 There are special meters, but these are expensive (around 3000 Euro) so the question is: “what do we need to measure for our experiments?” and “can we find affordable sensors to do so”. When characteristics of the light is known, it is possible to find a relation between Lux and PPFD, but if not measurements can be pretty meaningless.
 
 More background on lighting metrics can be found in [”About PAR, PPF and PPFD, understanding the Metrics”](https://fluence.science/science-articles/horticulture-lighting-metrics/) and [“bepalen of een plant voldoende licht krijgt met een lichtmeter” (in Dutch)](https://www.foodplanting.com/2018/10/22/licht-en-planten-bepalen-of-een-plant-voldoende-licht-krijgt-met-een-lichtmeter/)
 
-Looking for an affordable approach...
+BH1750 is the standard sensor in the Astroplant kits. It is affordable en versatile, but we have to experiment to see how usable its measurements are.
 
-BH1750
+TSL 2561 is also a much used sensor, with an additional possibility to measure visible and near infra red light apart. 
 
-TSL 2561
+SI 1145 is also called a sunlight sensor with a special function to estimate the UV index.
 
-SI 1145
-
-Spectro meter
+One idea to measure or estimate the light characteristic is by use of a spectrometer. Most spectrometers are expensive too, but we found this [compact AS7265x](https://www.tindie.com/products/onehorse/compact-as7265x-spectrometer/). The same sensor set is also described in [this quick start guide](https://nl.mouser.com/pdfDocs/AS7265x_QG000122_1-00.pdf)
 
 [uFire PAR sensor](https://www.ufire.co/par/)
 
