@@ -1,10 +1,10 @@
 [[Home]]
 
 Basic
-1. [[Block_1_Basic_Physical_Computing]]
+1. [[Block-1-Basic-Physical-Computing]]
 2. ...
 
-[[Advanced]]
+Advanced
 1. ...
 
 [[Tips-and-Tricks]]
