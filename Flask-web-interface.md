@@ -13,3 +13,10 @@ Since the display of the kit is small (16x2 characters) and we have only 3 physi
 4. Maybe a page to start and stop AE processes: List with row buttons on/off.
 
 5. A page to start and stop the making of a time lapse video. (Preview, start/stop button, interval, number of images taken so far. )
+
+### Links 
+* A basic intro about Flask on the Raspberry Pi can be found at [Pi Projects](https://projects.raspberrypi.org/en/projects/python-web-server-with-flask)
+
+* A much more elaborate source [Explore Flask](https://exploreflask.com/en/latest/)
+
+* There is also the official [user guide](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and [tutorial].(https://flask.palletsprojects.com/en/1.1.x/tutorial/) 
