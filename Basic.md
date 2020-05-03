@@ -1,5 +1,3 @@
-Back to [Advanced software](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Advanced-software)
-
 ### Button 
 [button demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/button_demo.py)
 ### Toggle button
