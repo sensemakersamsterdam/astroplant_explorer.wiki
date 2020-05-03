@@ -30,6 +30,6 @@ A waterproof version of the DS18B20 is included with every Astroplant kit and ac
 
 [uFire conductivity sensor](https://www.ufire.co/ec/)
 
-Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate some check is useful. There are many methods to measure water level. In a first experiment the [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was tested.
+Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate some check is useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
 
 
