@@ -8,7 +8,7 @@ Back to [Advanced software](https://github.com/sensemakersamsterdam/astroplant_e
 [LED demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/led_demo.py)
 ### Toggle LED
 [Toggle LED demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/toggle_led_demo.py)
-### [[Button and LED]]
+### Button and LED
 [Button and LED demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/button_led_demo.py)
 ### DHT22
 [DHT demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/dht_demo.py)
