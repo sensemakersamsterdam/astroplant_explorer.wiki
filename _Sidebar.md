@@ -13,7 +13,7 @@ Advanced
 3. Lib
     - [[Drivers]]
     - [[Utilities]]
-4. [[Demos]]
+4. Demos
     - [[Basic]]
     - [[Advanced]]
     - [[MQTT-demo]]
