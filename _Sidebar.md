@@ -4,6 +4,8 @@ Basic
 1. [[Basic-Physical-Computing]]
 2. [[Sensors]]
 3. [[Actuators]]
+4. [[System-Control]]
+5. [[Cloud-computing]]
 
 Advanced
 1. ...
