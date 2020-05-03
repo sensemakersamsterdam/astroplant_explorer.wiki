@@ -33,6 +33,6 @@ To estimate the concentration of nutrients in a hydroponic system, eC and pH are
 
 A waterproof version of the DS18B20 is included with every Astroplant kit and actually doing pretty well. So far there is no reason to look for alternatives. The uFire pH and eC sensors come with a similar sensor for temperature compensation.
 
-Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate some check is useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
+Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate a regular check (or timely alert) can be useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
 
 
