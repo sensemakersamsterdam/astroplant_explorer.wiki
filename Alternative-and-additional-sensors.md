@@ -19,7 +19,7 @@ The TSL 2561 is also a much used sensor, with an additional possibility to measu
 
 The SI 1145 is also called a sunlight sensor with a special function to estimate the UV index.
 
-One idea to measure or estimate the light characteristic is by use of a spectrometer. Most spectrometers are expensive too, but we found this [compact AS7265x](https://www.tindie.com/products/onehorse/compact-as7265x-spectrometer/). The same sensor set is also described in [this quick start guide](https://nl.mouser.com/pdfDocs/AS7265x_QG000122_1-00.pdf)
+One idea to measure or estimate the light characteristic is by use of a spectrometer. Most spectrometers are expensive too, but we found this [compact AS7265x](https://www.tindie.com/products/onehorse/compact-as7265x-spectrometer/). The same sensor set is also described in [this Horticulture quick start guide](https://nl.mouser.com/pdfDocs/AS7265x_QG000122_1-00.pdf)
 
 We also have a [uFire PAR sensor](https://www.ufire.co/par/) to compare with the BF1750 under different light conditions.
 
