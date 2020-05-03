@@ -1,4 +1,4 @@
-[[Home]]
+**[[Home]]**
 
 **Basic Learning Stuff**
 1. [[Basic-Physical-Computing]]
