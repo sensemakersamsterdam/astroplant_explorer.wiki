@@ -1,5 +1,11 @@
 [[Home]]
-* overview
+
+[[Basic]]
+1. [[Block_1_Basic_Physical_computing]]
+2. ...
+
+[[Advanced]]
+1. ...
 
 [[Tips-and-Tricks]]
 1. [[Mount your RasPi as a disk]]
