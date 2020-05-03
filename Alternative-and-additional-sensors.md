@@ -13,11 +13,11 @@ There are special meters for this, but most are expensive (around 3000 Euro) so 
 
 More background on lighting metrics can be found in [”About PAR, PPF and PPFD, understanding the Metrics”](https://fluence.science/science-articles/horticulture-lighting-metrics/) and [“bepalen of een plant voldoende licht krijgt met een lichtmeter” (in Dutch)](https://www.foodplanting.com/2018/10/22/licht-en-planten-bepalen-of-een-plant-voldoende-licht-krijgt-met-een-lichtmeter/)
 
-BH1750 is the standard sensor in the Astroplant kits. It is affordable en versatile, but we have to experiment to see how usable its measurements are.
+The BH1750 is the standard sensor in the Astroplant kits. It is affordable en versatile, but we have to experiment to see how usable its measurements are.
 
-TSL 2561 is also a much used sensor, with an additional possibility to measure visible and near infra red light apart. 
+The TSL 2561 is also a much used sensor, with an additional possibility to measure visible and near infra red light apart. 
 
-SI 1145 is also called a sunlight sensor with a special function to estimate the UV index.
+The SI 1145 is also called a sunlight sensor with a special function to estimate the UV index.
 
 One idea to measure or estimate the light characteristic is by use of a spectrometer. Most spectrometers are expensive too, but we found this [compact AS7265x](https://www.tindie.com/products/onehorse/compact-as7265x-spectrometer/). The same sensor set is also described in [this quick start guide](https://nl.mouser.com/pdfDocs/AS7265x_QG000122_1-00.pdf)
 
@@ -27,9 +27,9 @@ We also have a [uFire PAR sensor](https://www.ufire.co/par/) to compare with the
 
 To estimate the concentration of nutrients in a hydroponic system, eC and pH are often measured. The water temperature is then needed for temperature compensation. Water level can be practical to prevent the system running dry.
 
-[uFire pH sensor](https://www.ufire.co/ph/)
+We have a [uFire pH sensor](https://www.ufire.co/ph/) to start experimenting with. It is relative affordable and has standard software libraries for both Raspberry Pi (Python) and Arduino.
 
-[uFire conductivity sensor](https://www.ufire.co/ec/)
+We also have a [uFire conductivity sensor](https://www.ufire.co/ec/) to experiment. Also here software is available from the manufacturer. 
 
 A waterproof version of the DS18B20 is included with every Astroplant kit and actually doing pretty well. So far there is no reason to look for alternatives. The uFire pH and eC sensors come with a similar sensor for temperature compensation.
 
