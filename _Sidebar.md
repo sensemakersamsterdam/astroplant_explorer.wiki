@@ -25,5 +25,5 @@
 3. [[Mount your RasPi as a disk]]
 
 **Future stuff**
-1. [[Flask web interface]]
+1. [[Web interface]]
 2. [[Alternative and additional sensors]]
