@@ -22,14 +22,14 @@ SI 1145
 
 Spectro meter
 
-uFire PAR meter
+[uFire PAR sensor](https://www.ufire.co/par/)
 
 ### Water
 Temperature...
 
-pH...[uFire pH sensor](https://www.ufire.co/ph/)
+[uFire pH sensor](https://www.ufire.co/ph/)
 
-eC... [uFire conductivity sensor](https://www.ufire.co/ec/)
+[uFire conductivity sensor](https://www.ufire.co/ec/)
 
 water level...
 
