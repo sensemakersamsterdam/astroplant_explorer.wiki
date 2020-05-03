@@ -1,5 +1,3 @@
-Back to [Advanced software](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Advanced-software)
-
 In theory the Astroplan Explorer boards could run the full Astroplant software.  Perhaps with some adaptation.  However, this full stack is aimed at controlling a 'production' Astroplant.  There is lots of code usefull for maintenance and running the machine in an experiment.  But this obfuscates the essential code and makes it less suitable for learning and experimentation.
 
 Hence a new stack is under development, specifically for the **Astroplant Explorer boards**.  It aims to provide:
