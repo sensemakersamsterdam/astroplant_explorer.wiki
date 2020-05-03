@@ -12,5 +12,6 @@ Advanced
 2. [[Concepts-and-structure]]
 
 [[Tips-and-Tricks]]
-1. [[Mount your RasPi as a disk]]
+1. [[Explorer-kit--List-of-materials]]
 2. [[How to contribute and work with GitHub]]
+3. [[Mount your RasPi as a disk]]
