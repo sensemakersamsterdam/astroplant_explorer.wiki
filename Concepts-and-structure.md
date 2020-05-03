@@ -1,4 +1,4 @@
-Back to [Phase 2: improvements & extensions - New Software](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Phase-2:-improvements-&-extensions)
+Back to [Advanced software](https://github.com/sensemakersamsterdam/astroplant_explorer/wiki/Advanced-software)
 
 # Concurrency and MQTT
 Controlling something like the Astroplant Explorer board (or the full Astroplant for that matter) means that you need to do multiple things, seemingly at the same time. Example: when your program wants to read a couple of CO2 measurements and then compute the average, you still want to be able to press a button. This means that the processor of your Raspberry needs alternate between these two task quickly, giving you the impression that both happen at the same time.
