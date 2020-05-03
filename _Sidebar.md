@@ -16,7 +16,7 @@ Advanced
 4. Demos
     - [[Basic]]
     - [[Advanced]]
-    - [[MQTT-demo]]
+    - [[MQTT-demos]]
     - [[Sample-Application]]
 
 Tips-and-Tricks
