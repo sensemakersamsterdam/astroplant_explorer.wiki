@@ -1,3 +1,3 @@
-Here is where the utilities for looking up IP address of the Pi, MQTT tools and the general configuration tool  live.  
+Utilities is a collection of tools. Examples are MQTT communication, getting your IP address(es), reading a configuration file. By using this library we need to write and maintain this utility stuff only once, and we create a common way of doing things. 
 
 To browse the utilities library you need to be [here in ae_util](https://github.com/sensemakersamsterdam/astroplant_explorer/tree/master/explorer/lib/ae_util).
