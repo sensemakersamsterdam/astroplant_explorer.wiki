@@ -5,7 +5,7 @@ The most common things to measure at air in a greenhouse are air temperature, re
 
 **DHT22 versus BME280** : since we already found that the DHT sensors are not always performing well, we look into the alternative BME280. This sensor is also very popular and does not cost much more. In the 'official astroplant' software it is already supported. (but the sensor is not with Astroplant Maker kits yet). The idea is to compare both type of sensors some time side by side and discuss the results.
 
-**MH Z19B versus SH-11** : people who have been working with CO2 sensors for a long time have expressed doubts about the use of the cheap MH Z19B sensor for this purpose. A 'relative' affordable alternative seems to be the SenseAir Sunrise SH-11. Again we will do a comparison to see what 'makes sense for this application'
+**MH Z19B versus SE-11** : people who have been working with CO2 sensors for a long time have expressed doubts about the use of the cheap MH Z19B sensor for this purpose. A 'relative' affordable alternative seems to be the SenseAir Sunrise SE-11. Again we will do a comparison to see what 'makes sense for this application'
 
 ### Light
 Light measurements for plant...
