@@ -1,6 +1,6 @@
 [[Home]]
 
-****Basic Learning Stuff
+**Basic Learning Stuff**
 1. [[Basic-Physical-Computing]]
 2. [[Sensors]]
 3. [[Actuators]]
