@@ -1,0 +1,15 @@
+### Web interface
+
+Since the display of the kit is small (16x2 characters) and we have only 3 physical buttons, it would be interesting to find another way to interact with the kit. Adding a large display and many buttons would make it a lot larger and more expensive: very often we see now that a web interface is a really good addition. 
+
+### Cases
+1. To get a quick overview on the status of the astroplant: a simple dashboard with latest sensor readings, actuator status,  plus a list of the last error messages. For much more detailed info there is the back-end with collected data, and there are local logfiles: A button to download those logfiles would also be handy.
+
+2. To configure the wifi network. Like in RaspiWiFi one should be able to select a SSID and give a password when the astroplant is moved to a place where the credentials are different. (To connect your computer/phone before the network has been configured, the local access point feature is needed)
+
+
+3. A page for manual entry of measurements that can not be done by sensors now (like measuring plant size) or events that are good to know when interpreting the data. (Liters water added, relocated plant to another room...) Could be simple form with topic(from list), subtopic (from list) and message (free text field) to send over MQTT 
+
+4. Maybe a page to start and stop AE processes: List with row buttons on/off.
+
+5. A page to start and stop the making of a time lapse video. (Preview, start/stop button, interval, number of images taken so far. )
