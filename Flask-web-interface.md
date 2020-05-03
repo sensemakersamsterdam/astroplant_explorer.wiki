@@ -2,7 +2,7 @@
 
 Since the display of the kit is small (16x2 characters) and we have only 3 physical buttons, it would be interesting to find another way to interact with the kit. Adding a large display and many buttons would make it a lot larger and more expensive. Very often we see now that a web interface is a really good addition. A URL (represented as a QR-code?) would allow users to use their mobile phone to go quickly to overview and configuration pages.
 
-### Cases
+### Use Cases
 1. To get a quick overview on the status of the astroplant: a simple dashboard with latest sensor readings, actuator status,  plus a list of the last error messages. For much more detailed info there is the back-end with collected data, so we will not duplicate that. For system and software exceptions, there are local logfiles: A button to download local logfiles on the overview page would also be handy.
 
 2. To configure the wifi network. Like in RaspiWiFi one should be able to select a SSID and give a password when the astroplant is moved to a place where the credentials are different. (In addition, a way to turn the Pi into a Access Point will be needed, otherwise such a web interface won't be useful...)
