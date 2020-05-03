@@ -9,6 +9,7 @@ Basic
 
 Advanced
 1. [[Overview]]
+2. [[Concepts-and-structure]]
 
 [[Tips-and-Tricks]]
 1. [[Mount your RasPi as a disk]]
