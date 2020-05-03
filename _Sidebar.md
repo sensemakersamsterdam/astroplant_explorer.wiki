@@ -6,6 +6,7 @@
 3. [[Actuators]]
 4. [[System-Control]]
 5. [[Cloud-computing]]
+6. [[Time-lapse-video]]
 
 **Advanced software**
 1. [[Overview]]
