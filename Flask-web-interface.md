@@ -19,4 +19,4 @@ Since the display of the kit is small (16x2 characters) and we have only 3 physi
 
 * A much more elaborate source [Explore Flask](https://exploreflask.com/en/latest/)
 
-* There is also the official [user guide](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and [tutorial].(https://flask.palletsprojects.com/en/1.1.x/tutorial/) 
+* There is also the official [user guide](https://flask.palletsprojects.com/en/1.1.x/#user-s-guide) and [tutorial](https://flask.palletsprojects.com/en/1.1.x/tutorial/) 
