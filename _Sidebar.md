@@ -1,13 +1,13 @@
 [[Home]]
 
-Basic Learning Stuff
+****Basic Learning Stuff
 1. [[Basic-Physical-Computing]]
 2. [[Sensors]]
 3. [[Actuators]]
 4. [[System-Control]]
 5. [[Cloud-computing]]
 
-[[Advanced software]]
+****[[Advanced software]]
 1. [[Overview]]
 2. [[Concepts-and-structure]]
 3. Lib
@@ -19,7 +19,7 @@ Basic Learning Stuff
     - [[MQTT-demos]]
     - [[Sample-Application]]
 
-Tips-and-Tricks
+****Tips-and-Tricks
 1. [[Explorer-kit--List-of-materials]]
 2. [[How to contribute and work with GitHub]]
 3. [[Mount your RasPi as a disk]]
