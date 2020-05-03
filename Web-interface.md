@@ -15,7 +15,8 @@ Since the display of the kit is small (16x2 characters) and we have only 3 physi
 5. A page to start and stop the making of a time lapse video. (Preview, start/stop button, interval, number of images taken so far. )
 
 ### Links 
-Flask 
+Flask is a candidate to make a web interface. It is light weight Python based and runs on a Pi.
+
 * A basic intro about Flask on the Raspberry Pi can be found at [Pi Projects](https://projects.raspberrypi.org/en/projects/python-web-server-with-flask)
 
 * A much more elaborate source [Explore Flask](https://exploreflask.com/en/latest/)
