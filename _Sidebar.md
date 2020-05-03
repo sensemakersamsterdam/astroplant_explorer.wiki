@@ -1,7 +1,7 @@
 [[Home]]
 
 Basic
-1. [[Block-1-Basic-Physical-Computing]]
+1. [[Basic-Physical-Computing]]
 2. ...
 
 Advanced
