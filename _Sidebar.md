@@ -26,4 +26,4 @@
 
 **Future stuff**
 1. [[Flask web interface]]
-2. [[Alternative / additional sensors]]
+2. [[Alternative and additional sensors]]
