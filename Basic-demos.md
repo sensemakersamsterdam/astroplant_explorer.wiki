@@ -8,9 +8,9 @@
 [Toggle LED demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/toggle_led_demo.py)
 ### Button and LED
 [Button and LED demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/button_led_demo.py)
-### DHT22
+### DHT22 (air temperature and relative humidity)
 [DHT demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/dht_demo.py)
-### BME280
+### BME280 (air temperature, pressure and relative humidity)
 [BME 280 demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/bme280_demo.py)
 ### DSB18B20 (water temperature)
 [DS18B20 demo](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/explorer/basic_demos/ds18b20_demo.py)
