@@ -7,7 +7,7 @@
 4. [[System-Control]]
 5. [[Cloud-computing]]
 
-**[[Advanced software]]**
+**Advanced software**
 1. [[Overview]]
 2. [[Concepts-and-structure]]
 3. Lib
