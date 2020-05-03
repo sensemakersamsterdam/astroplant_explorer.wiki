@@ -14,8 +14,8 @@
     - [[Drivers]]
     - [[Utilities]]
 4. Demos
-    - [[Basic]]
-    - [[Advanced]]
+    - [[Basic-demos]]
+    - [[Advanced-demos]]
     - [[MQTT-demos]]
     - [[Sample-Application]]
 
