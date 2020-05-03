@@ -2,7 +2,8 @@
 
 Basic
 1. [[Basic-Physical-Computing]]
-2. ...
+2. [[Sensors]]
+3. [[Actuators]]
 
 Advanced
 1. ...
