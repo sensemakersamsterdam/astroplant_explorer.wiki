@@ -9,7 +9,7 @@ The whole kit should be affordable, and parts should be easy to get. (total pric
 The explorer kit should be extensible: when students want to try out new things, they should not be restricted by the design. 
 
 # Conceptual
-Inspired by the Snips developer kit, we developed a perforated board on which a Raspberry Pi, sensors and actuators can be fixed. In addition, we designed a very simply break-out hat (PCB) for a Raspberry Pi (zero) with Grove connectors. Many components are widely available with Grove connectors. Grove connectors will make assembly easy and minimize the risk of mistakes. Jumper wires can also be used when needed for extensions.
+Inspired by the Snips developer kit, we developed a perforated board on which a Raspberry Pi, sensors and actuators can be fixed. In addition, we designed a very simply break-out hat (PCB) for a Raspberry Pi with Grove connectors. Many components are widely available with Grove connectors. Grove connectors will make assembly easy and minimize the risk of mistakes. But alternatively jumper wires can be used when the Grove connectors are not enough.
 
 # Project
 Teachers can decide on their own project approach, depending on the age, knowledge and interest of students involved. Several building blocks will be made available with documentation, code and (if necessary) additional hardware. Since the Astroplant is using a Raspberry Pi, some knowledge of Linux (Raspbian) and Python is recommended. 
