@@ -35,6 +35,8 @@ A waterproof version of the DS18B20 is included with every Astroplant kit and ac
 
 Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate a regular check (or timely alert) can be useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
 
+### List
+
 | Sensor    | type             | i2c address       | documentation / source                                                      |
 |-----------|------------------|-------------------|-----------------------------------------------------------------------------|
 | BH1750    | light            | 0x23              | https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf               |
