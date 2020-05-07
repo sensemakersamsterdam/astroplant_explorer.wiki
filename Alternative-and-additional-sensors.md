@@ -35,4 +35,21 @@ A waterproof version of the DS18B20 is included with every Astroplant kit and ac
 
 Measurement of water level can be practical to prevent plants and pumps running dry. Since water will evaporate a regular check (or timely alert) can be useful. There are many methods to measure water level. In a first experiment a [Milone eTape sensor](https://milonetech.com/products/standard-etape-assembly) was used.
 
-
+| Sensor    | type             | i2c address       | documentation / source                                                      |
+|-----------|------------------|-------------------|-----------------------------------------------------------------------------|
+| BH1750    | light            | 0x23              | https://www.mouser.com/datasheet/2/348/bh1750fvi-e-186247.pdf               |
+| LCD       | display          | 0x27              | AliExpress (16x2 LCD 3.3V, I2C)                                             |
+| TSL2561   | light            | 0x29              | http://wiki.seeedstudio.com/Grove-Digital_Light_Sensor/                     |
+| LCD       | display          | 0x38              | AliExpress (16x2 LCD 3.3V, I2C)                                             |
+| LCD       | display          | 0x3E              | http://wiki.seeedstudio.com/Grove-LCD_RGB_Backlight/                        |
+| uFire eC  | conductivity     | 0x3C              | https://www.ufire.co/docs/uFire_EC/#connections                             |
+| uFire pH  | pH               | 0x3F              | https://www.ufire.co/docs/uFire_ISE/#getting-started                        |
+| 16ch PWM  | pwm, servo       | 0x40 (selectable) | https://www.adafruit.com/product/815                                        |
+| SHT31     | temp, hum        | 0x45              | http://wiki.seeedstudio.com/Grove-TempAndHumi_Sensor-SHT31/                 |
+| Spectro   | light spectrum   | 0x49              | https://www.sparkfun.com/products/15050                                     |
+| uFire PAR | PAR              | 0x4B              | https://www.ufire.co/docs/uFire_PAR/                                        |
+| ADC       | analog > digital | 0x50              | http://wiki.seeedstudio.com/Grove-I2C_ADC/                                  |
+| SI1145    | light            | 0x60              | http://wiki.seeedstudio.com/Grove-Sunlight_Sensor/                          |
+| SCD30     | CO2 (temp, hum)  | 0x61              | http://wiki.seeedstudio.com/Grove-CO2_Temperature_Humidity_Sensor-SCD30/    |
+| SE 11     | CO2              | 0x68              | http://co2meters.com/Documentation/Manuals/Manual-Development-Kit-SE-11.pdf |
+| BME 280   | temp, pres, hum  | 0x76              | http://wiki.seeedstudio.com/Grove-Barometer_Sensor-BME280/                  |
