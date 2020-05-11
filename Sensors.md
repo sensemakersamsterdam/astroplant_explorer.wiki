@@ -82,4 +82,6 @@ The UART protocol uses to wires one from TX (transmit) of the sensor to RX (read
 
 Use the test script "[co2.py](https://github.com/sensemakersamsterdam/astroplant_explorer/blob/master/learning_stuff/co2.py)"
 
+This script needs the pyserial library that is installed on your raspberry. N.B.: if the library 'serial' is installed, please uninstall it.   
+
 More info on the MH-Z19B sensor can be found at https://github.com/UedaTakeyuki/mh-z19 
