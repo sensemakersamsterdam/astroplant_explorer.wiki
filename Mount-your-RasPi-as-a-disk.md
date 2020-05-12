@@ -22,7 +22,8 @@ SO here is the recipe, with thanks to [[raspberry-pi-samba article]](https://pim
     * The share needs a name. I'll use "ae_pi_home".
 1.  Now **sudo**-edit the Samba config file `/etc/samba/smb.conf` with your favorite editor. Add the following stuff **at the end**.
 
-```[ae_pi_home]
+```
+[ae_pi_home]
 path = /home/pi
 writeable=Yes
 create mask=0777
